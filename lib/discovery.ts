@@ -6,6 +6,7 @@ import {
   MAIN_SITE_URL,
   PUBLIC_BASE_URL,
   SERVER_DESCRIPTION,
+  SERVER_ICON,
   SERVER_NAME,
   SERVER_TITLE,
   SERVER_VERSION,
@@ -32,6 +33,7 @@ export function serverCard() {
     description: SERVER_DESCRIPTION,
     version: SERVER_VERSION,
     websiteUrl: PUBLIC_BASE_URL,
+    icons: [SERVER_ICON],
     remotes: [
       {
         type: "streamable-http" as const,
@@ -69,6 +71,7 @@ export function registryServerJson() {
         url: `${PUBLIC_BASE_URL}/mcp`,
       },
     ],
+    icons: [SERVER_ICON],
   };
 }
 

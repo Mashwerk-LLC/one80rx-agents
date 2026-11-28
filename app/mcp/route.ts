@@ -1,6 +1,6 @@
 import { createMcpHandler } from "mcp-handler";
 import { z } from "zod";
-import { MCP_INSTRUCTIONS, SERVER_NAME, SERVER_VERSION } from "@/lib/constants";
+import { MCP_INSTRUCTIONS, SERVER_ICON, SERVER_NAME, SERVER_VERSION } from "@/lib/constants";
 import { verifiedProtocols } from "@/lib/data";
 import { PublicError } from "@/lib/errors";
 import {
@@ -52,6 +52,14 @@ function fail(error: unknown) {
   };
 }
 
+// mcp-handler types serverInfo as name and version. The SDK Implementation
+// also accepts icons, and this object is forwarded unchanged on initialize.
+const serverInfo = {
+  name: SERVER_NAME,
+  version: SERVER_VERSION,
+  icons: [SERVER_ICON],
+};
+
 const mcp = createMcpHandler(
   (server) => {
     server.registerTool(
@@ -63,7 +71,16 @@ const mcp = createMcpHandler(
       "get_treatment",
       {
         ...describe("get_treatment"),
-        inputSchema: z.object({ slug: z.string().regex(/^[a-z0-9-]+$/) }).strict(),
+        inputSchema: z
+          .object({
+            slug: z
+              .string()
+              .regex(/^[a-z0-9-]+$/)
+              .describe(
+                "Treatment slug exactly as returned by list_treatments, in lowercase letters, digits and hyphens, for example semaglutide.",
+              ),
+          })
+          .strict(),
       },
       async ({ slug }) => {
         try {
@@ -94,8 +111,18 @@ const mcp = createMcpHandler(
         ...describe("eligibility_prescreen"),
         inputSchema: z
           .object({
-            age: z.number().int().min(0).max(120),
-            state: z.string().regex(/^[A-Za-z]{2}$/),
+            age: z
+              .number()
+              .int()
+              .min(0)
+              .max(120)
+              .describe("The person's age in whole years, from 0 to 120."),
+            state: z
+              .string()
+              .regex(/^[A-Za-z]{2}$/)
+              .describe(
+                "Two-letter USPS state code, for example FL. Case-insensitive. No other location detail is accepted.",
+              ),
           })
           .strict(),
       },
@@ -113,7 +140,12 @@ const mcp = createMcpHandler(
         ...describe("get_intake_link"),
         inputSchema: z
           .object({
-            protocol: z.enum(protocolValues).optional(),
+            protocol: z
+              .enum(protocolValues)
+              .optional()
+              .describe(
+                "Optional treatment protocol to pre-select on the eligibility page. Must be one of the allowed values. Omit it to get the plain eligibility link.",
+              ),
           })
           .strict(),
       },
@@ -127,7 +159,7 @@ const mcp = createMcpHandler(
     );
   },
   {
-    serverInfo: { name: SERVER_NAME, version: SERVER_VERSION },
+    serverInfo,
     instructions: MCP_INSTRUCTIONS,
   },
 );

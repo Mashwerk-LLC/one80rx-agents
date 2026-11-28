@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, it } from "node:test";
-import { SERVER_DESCRIPTION } from "../lib/constants";
+import { SERVER_DESCRIPTION, SERVER_ICON } from "../lib/constants";
 import { aiCatalog, llmsText, registryServerJson, robotsText, serverCard } from "../lib/discovery";
 import { openApiDocument } from "../lib/openapi";
 import { consumeRateLimit, resetRateLimitForTests } from "../lib/http";
@@ -14,6 +14,7 @@ describe("discovery documents", () => {
     );
     assert.deepEqual(committed, registryServerJson());
     assert.equal(committed.description, SERVER_DESCRIPTION);
+    assert.deepEqual(committed.icons, [SERVER_ICON]);
     assert.equal(committed.remotes[0].type, "streamable-http");
     assert.equal(committed.remotes[0].url, "https://agents.one80rx.com/mcp");
   });
@@ -25,6 +26,7 @@ describe("discovery documents", () => {
     assert.equal(catalog.entries[0]?.type, "application/mcp-server-card+json");
     assert.equal(catalog.entries[0]?.url, "https://agents.one80rx.com/mcp/server-card");
     assert.equal(card.name, "com.one80rx/treatments");
+    assert.deepEqual(card.icons, [SERVER_ICON]);
     assert.equal(card.remotes[0]?.url, "https://agents.one80rx.com/mcp");
     assert.ok(card.description.length <= 100);
   });

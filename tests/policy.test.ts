@@ -28,9 +28,14 @@ function filesUnder(dir: string): string[] {
 
 describe("public copy", () => {
   it("keeps brand names and price language out of served content", () => {
+    const route = readFileSync(join(root, "app/mcp/route.ts"), "utf8");
+    const argumentDescriptions = [...route.matchAll(/\.describe\(\s*"([^"]*)"/g)]
+      .map((match) => match[1])
+      .join("\n");
     const blobs = [
       ...filesUnder(join(root, "data")).map((path) => [path, readFileSync(path, "utf8")] as const),
       ["app/page.tsx", readFileSync(join(root, "app/page.tsx"), "utf8")] as const,
+      ["mcp argument descriptions", argumentDescriptions] as const,
       ["llms.txt", llmsText()] as const,
       ["tools", TOOLS.map((tool) => `${tool.title}\n${tool.description}`).join("\n")] as const,
       ["disclaimer", DISCLAIMER] as const,
@@ -40,6 +45,10 @@ describe("public copy", () => {
       if (BRAND.test(text) || PRICE.test(text)) hits.push(label.replace(root, ""));
     }
     assert.deepEqual(hits, []);
+    assert.match(argumentDescriptions, /slug exactly as returned by list_treatments/);
+    assert.match(argumentDescriptions, /age in whole years, from 0 to 120/);
+    assert.match(argumentDescriptions, /Two-letter USPS state code/);
+    assert.match(argumentDescriptions, /Optional treatment protocol to pre-select/);
   });
 
   it("does not make outcome claims in treatment copy", () => {
