@@ -1,0 +1,126 @@
+{
+  "reviewedOn": "2026-11-28",
+  "disclaimer": "One80Rx Learn publishes general guides. A guide is not a treatment offer and is not medical advice. A licensed provider decides whether any treatment is appropriate.",
+  "listSourceUrl": "https://learn.one80rx.com/llms.txt",
+  "resources": [
+    {
+      "slug": "what-is-nad",
+      "title": "What Is NAD+?",
+      "summary": "Educational guide to the coenzyme NAD+: what it is, that it is not a peptide, and what the guide says about the FDA status of IV or injectable NAD+.",
+      "url": "https://learn.one80rx.com/what-is-nad/",
+      "offeredAsTreatment": false
+    },
+    {
+      "slug": "what-is-bpc-157",
+      "title": "What Is BPC-157?",
+      "summary": "Educational guide to BPC-157. The guide says it is not FDA-approved and that human research is limited. No public BPC-157 treatment page was found on one80rx.com when this file was reviewed.",
+      "url": "https://learn.one80rx.com/what-is-bpc-157/",
+      "offeredAsTreatment": false
+    },
+    {
+      "slug": "what-are-compounded-glp-1-medications-with-b12-or-glycine",
+      "title": "What Are Compounded GLP-1 Medications With B12 or Glycine?",
+      "summary": "Educational guide to compounded semaglutide or tirzepatide mixed with vitamin B12 or glycine. The guide says compounded drugs are not FDA-approved.",
+      "url": "https://learn.one80rx.com/what-are-compounded-glp-1-medications-with-b12-or-glycine/",
+      "offeredAsTreatment": false
+    },
+    {
+      "slug": "who-should-not-take-a-glp-1-medication",
+      "title": "Who Should Not Take a GLP-1 Medication?",
+      "summary": "Educational guide summarizing FDA-label situations in which the guide says semaglutide or tirzepatide should not be used, including medullary thyroid carcinoma, MEN 2, and a serious allergic reaction.",
+      "url": "https://learn.one80rx.com/who-should-not-take-a-glp-1-medication/",
+      "offeredAsTreatment": false
+    },
+    {
+      "slug": "how-do-you-inject-a-glp-1-medication",
+      "title": "How Do You Inject a GLP-1 Medication?",
+      "summary": "Educational guide to under-the-skin injection sites and handling steps the guide attributes to FDA labeling. A licensed provider gives personal instructions.",
+      "url": "https://learn.one80rx.com/how-do-you-inject-a-glp-1-medication/",
+      "offeredAsTreatment": false
+    },
+    {
+      "slug": "how-should-you-store-glp-1-medication",
+      "title": "How Should You Store GLP-1 Medication?",
+      "summary": "Educational guide to refrigeration and room-temperature storage windows the guide attributes to FDA labeling.",
+      "url": "https://learn.one80rx.com/how-should-you-store-glp-1-medication/",
+      "offeredAsTreatment": false
+    },
+    {
+      "slug": "what-happens-if-you-miss-a-glp-1-dose",
+      "title": "What Happens If You Miss a GLP-1 Dose?",
+      "summary": "Educational guide to missed-dose windows the guide attributes to FDA labeling for weekly semaglutide and tirzepatide. A licensed provider gives personal instructions.",
+      "url": "https://learn.one80rx.com/what-happens-if-you-miss-a-glp-1-dose/",
+      "offeredAsTreatment": false
+    },
+    {
+      "slug": "how-do-glp-1-medications-work",
+      "title": "How Do GLP-1 Medications Work?",
+      "summary": "Educational guide to GLP-1 as a gut hormone and to where the guide says GLP-1 receptor agonists act.",
+      "url": "https://learn.one80rx.com/how-do-glp-1-medications-work/",
+      "offeredAsTreatment": false
+    },
+    {
+      "slug": "what-are-the-side-effects-of-tirzepatide",
+      "title": "What Are the Side Effects of Tirzepatide?",
+      "summary": "Educational guide to digestive side effects and the boxed warning the guide attributes to tirzepatide FDA labeling.",
+      "url": "https://learn.one80rx.com/what-are-the-side-effects-of-tirzepatide/",
+      "offeredAsTreatment": false
+    },
+    {
+      "slug": "what-is-a-glp-1-plateau",
+      "title": "What Is a GLP-1 Plateau?",
+      "summary": "Educational guide defining the term GLP-1 plateau and what the guide says clinicians look at during one. It is not a promise of any result.",
+      "url": "https://learn.one80rx.com/what-is-a-glp-1-plateau/",
+      "offeredAsTreatment": false
+    },
+    {
+      "slug": "what-is-glp-1-microdosing",
+      "title": "What Is GLP-1 Microdosing?",
+      "summary": "Educational guide defining GLP-1 microdosing as doses or intervals outside FDA labeling, and stating that high-quality evidence is limited.",
+      "url": "https://learn.one80rx.com/what-is-glp-1-microdosing/",
+      "offeredAsTreatment": false
+    },
+    {
+      "slug": "what-should-you-eat-on-a-glp-1-medication",
+      "title": "What Should You Eat on a GLP-1 Medication?",
+      "summary": "Educational guide to meal patterns discussed in a nutrition advisory cited by the guide. It is not a personal meal plan.",
+      "url": "https://learn.one80rx.com/what-should-you-eat-on-a-glp-1-medication/",
+      "offeredAsTreatment": false
+    },
+    {
+      "slug": "what-are-the-side-effects-of-semaglutide",
+      "title": "What Are the Side Effects of Semaglutide?",
+      "summary": "Educational guide to digestive side effects the guide attributes to semaglutide FDA labeling.",
+      "url": "https://learn.one80rx.com/what-are-the-side-effects-of-semaglutide/",
+      "offeredAsTreatment": false
+    },
+    {
+      "slug": "how-does-tirzepatide-dosing-work",
+      "title": "How Does Tirzepatide Dosing Work?",
+      "summary": "Educational guide to the step-up schedule the guide attributes to tirzepatide labeling. A licensed provider decides the dose a person actually uses.",
+      "url": "https://learn.one80rx.com/how-does-tirzepatide-dosing-work/",
+      "offeredAsTreatment": false
+    },
+    {
+      "slug": "how-does-semaglutide-dosing-work",
+      "title": "How Does Semaglutide Dosing Work?",
+      "summary": "Educational guide to gradual semaglutide dose increases the guide attributes to labeling. A licensed provider decides the dose a person actually uses.",
+      "url": "https://learn.one80rx.com/how-does-semaglutide-dosing-work/",
+      "offeredAsTreatment": false
+    },
+    {
+      "slug": "what-is-tirzepatide",
+      "title": "What Is Tirzepatide?",
+      "summary": "Educational guide to tirzepatide, a dual GIP and GLP-1 receptor agonist. The published page heading includes a longer subtitle that this record does not repeat.",
+      "url": "https://learn.one80rx.com/what-is-tirzepatide/",
+      "offeredAsTreatment": false
+    },
+    {
+      "slug": "what-is-semaglutide",
+      "title": "What Is Semaglutide?",
+      "summary": "Educational guide to semaglutide, a GLP-1 receptor agonist. The published page heading includes a longer subtitle that this record does not repeat.",
+      "url": "https://learn.one80rx.com/what-is-semaglutide/",
+      "offeredAsTreatment": false
+    }
+  ]
+}

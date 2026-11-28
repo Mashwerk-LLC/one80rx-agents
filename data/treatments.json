@@ -1,0 +1,231 @@
+{
+  "reviewedOn": "2026-11-28",
+  "disclaimer": "A licensed provider decides whether any treatment is appropriate. This is general information from public One80Rx pages, not medical advice, a diagnosis, or a prescription.",
+  "treatments": [
+    {
+      "slug": "semaglutide",
+      "name": "Semaglutide",
+      "kind": "medication",
+      "form": "The public program page describes a weekly injection.",
+      "summary": "Semaglutide is a glucagon-like peptide-1 (GLP-1) receptor agonist offered on a public One80Rx program page as a compounded medication. A licensed provider decides whether it is appropriate.",
+      "whatItIs": "Semaglutide is a long-acting analog of GLP-1, a hormone the gut releases after a meal. The public One80Rx page describes the program as a weekly injection coordinated by a licensed provider. If that provider authorizes treatment, One80Rx says a partner compounding pharmacy prepares the medication.",
+      "mechanismNotes": [
+        "The public page describes semaglutide as engaging GLP-1 pathways, including slowing gastric emptying and appetite-related signaling.",
+        "Dose changes on the program are described as provider-directed."
+      ],
+      "process": [
+        "A person completes an online assessment.",
+        "A licensed provider reviews the consultation and decides whether treatment is appropriate.",
+        "If the provider authorizes treatment, the public page says a partner compounding pharmacy prepares the protocol and it is shipped, with structured check-ins and messaging access to the provider."
+      ],
+      "safetyNotes": [
+        "The public page says the program is not appropriate for people with a personal or family history of medullary thyroid carcinoma or multiple endocrine neoplasia syndrome type 2 (MEN 2), or for people who are pregnant or breastfeeding.",
+        "The public page also lists active pancreatitis or untreated severe gastrointestinal disease among clinical exclusions.",
+        "One80Rx states that compounded medications are not FDA-approved and that their safety, efficacy, and quality have not been independently verified by the FDA."
+      ],
+      "intakeProtocol": "semaglutide",
+      "assessmentUrl": "https://one80rx.com/eligibility?protocol=semaglutide",
+      "sourceUrls": ["https://one80rx.com/treatments/semaglutide"],
+      "relatedResourceSlugs": [
+        "what-is-semaglutide",
+        "how-does-semaglutide-dosing-work",
+        "what-are-the-side-effects-of-semaglutide",
+        "how-do-glp-1-medications-work",
+        "who-should-not-take-a-glp-1-medication"
+      ]
+    },
+    {
+      "slug": "tirzepatide",
+      "name": "Tirzepatide",
+      "kind": "medication",
+      "form": "The public program page describes an injectable program.",
+      "summary": "Tirzepatide is a dual agonist of the GIP receptor and the GLP-1 receptor. The public One80Rx page describes it as a compounded program. A licensed provider decides whether it is appropriate.",
+      "whatItIs": "Tirzepatide acts on two receptors: glucose-dependent insulinotropic polypeptide (GIP) and glucagon-like peptide-1 (GLP-1). The public One80Rx page describes the program as provider-directed. If a licensed provider authorizes treatment, One80Rx says a partner compounding pharmacy prepares the medication.",
+      "mechanismNotes": [
+        "The public page says tirzepatide engages the GIP receptor and the GLP-1 receptor.",
+        "The public page describes GLP-1 receptor activity as including appetite-related signaling and slowing how quickly food leaves the stomach.",
+        "Dose changes on the program are described as provider-directed."
+      ],
+      "process": [
+        "A person completes an online assessment.",
+        "A licensed provider reviews the consultation and decides whether treatment is appropriate.",
+        "If the provider authorizes treatment, the public page says a partner compounding pharmacy prepares the protocol and it is shipped, with structured check-ins and messaging access to the provider."
+      ],
+      "safetyNotes": [
+        "The public page says the program is not appropriate for people with a personal or family history of medullary thyroid carcinoma or MEN 2, or for people who are pregnant or breastfeeding.",
+        "The public page also lists active pancreatitis or untreated severe gastrointestinal disease among clinical exclusions.",
+        "One80Rx states that compounded medications are not FDA-approved and that their safety, efficacy, and quality have not been independently verified by the FDA."
+      ],
+      "intakeProtocol": "tirzepatide",
+      "assessmentUrl": "https://one80rx.com/eligibility?protocol=tirzepatide",
+      "sourceUrls": ["https://one80rx.com/treatments/tirzepatide"],
+      "relatedResourceSlugs": [
+        "what-is-tirzepatide",
+        "how-does-tirzepatide-dosing-work",
+        "what-are-the-side-effects-of-tirzepatide",
+        "how-do-glp-1-medications-work",
+        "who-should-not-take-a-glp-1-medication"
+      ]
+    },
+    {
+      "slug": "glp-1-microdose",
+      "name": "GLP-1 Microdose",
+      "kind": "protocol",
+      "form": "The public page describes a lower-dose GLP-1 protocol. It does not name a single active ingredient.",
+      "summary": "GLP-1 Microdose is a lower-dose GLP-1 protocol described on a public One80Rx page. That page does not name one active ingredient. A licensed provider decides whether it is appropriate.",
+      "whatItIs": "The public One80Rx page describes GLP-1 Microdose as using the GLP-1 receptor pathway at a lower dose than the site's standard GLP-1 program. The page does not name a single active ingredient. A licensed provider decides whether any treatment is appropriate.",
+      "mechanismNotes": [
+        "The public page says microdosing uses the same GLP-1 receptor mechanism at a lower dose.",
+        "The page does not state which GLP-1 medication is used."
+      ],
+      "process": [
+        "A person completes an online assessment.",
+        "A licensed provider reviews the consultation and decides whether treatment is appropriate.",
+        "If the provider authorizes treatment, the public page says a partner compounding pharmacy prepares the protocol and it is shipped, with structured check-ins."
+      ],
+      "safetyNotes": [
+        "The public page says the protocol is not appropriate for people with a personal or family history of medullary thyroid carcinoma or MEN 2, or for people who are pregnant or breastfeeding.",
+        "One80Rx states that compounded medications are not FDA-approved and that their safety, efficacy, and quality have not been independently verified by the FDA."
+      ],
+      "intakeProtocol": "glp-1-microdose",
+      "assessmentUrl": "https://one80rx.com/eligibility?protocol=glp-1-microdose",
+      "sourceUrls": ["https://one80rx.com/treatments/glp-1-microdose"],
+      "relatedResourceSlugs": [
+        "what-is-glp-1-microdosing",
+        "how-do-glp-1-medications-work",
+        "who-should-not-take-a-glp-1-medication"
+      ]
+    },
+    {
+      "slug": "glp-1-oral",
+      "name": "GLP-1 Oral",
+      "kind": "protocol",
+      "form": "The peptides page describes a daily oral GLP-1 option. It does not have a separate treatment page, and the card does not name a single active ingredient.",
+      "summary": "GLP-1 Oral is listed on the public One80Rx peptides page as a daily oral GLP-1 option. There is no separate treatment page. A licensed provider decides whether it is appropriate.",
+      "whatItIs": "The peptides page card describes GLP-1 Oral as a daily oral GLP-1 option and does not name a single active ingredient. The intake link published on that card uses the protocol value trt_glp1_oral. A licensed provider decides whether any treatment is appropriate.",
+      "mechanismNotes": [
+        "The public card does not describe a receptor-level mechanism beyond calling it an oral GLP-1 option."
+      ],
+      "process": [
+        "A person can open the eligibility page with the protocol value published on the peptides page.",
+        "A licensed provider reviews the request and decides whether treatment is appropriate.",
+        "The peptides page says authorized treatments are compounded by a licensed U.S. pharmacy and shipped."
+      ],
+      "safetyNotes": [
+        "One80Rx states that compounded medications are not FDA-approved and that their safety, efficacy, and quality have not been independently verified by the FDA.",
+        "The oral card does not publish a separate contraindication list. The GLP-1 program pages tell people who are pregnant, breastfeeding, or who have a personal or family history of medullary thyroid carcinoma or MEN 2 that those GLP-1 programs are not appropriate."
+      ],
+      "intakeProtocol": "trt_glp1_oral",
+      "assessmentUrl": "https://one80rx.com/eligibility?protocol=trt_glp1_oral",
+      "sourceUrls": ["https://one80rx.com/peptides"],
+      "relatedResourceSlugs": [
+        "how-do-glp-1-medications-work",
+        "what-are-compounded-glp-1-medications-with-b12-or-glycine"
+      ]
+    },
+    {
+      "slug": "sermorelin",
+      "name": "Sermorelin",
+      "kind": "medication",
+      "form": "The public page describes a bedtime subcutaneous peptide.",
+      "summary": "Sermorelin is a growth-hormone-releasing hormone analog described on a public One80Rx peptide page. A licensed provider decides whether it is appropriate.",
+      "whatItIs": "Sermorelin is a peptide made from the first 29 amino acids of growth-hormone-releasing hormone (GHRH). The public page describes it as prompting the pituitary to release growth hormone, rather than supplying growth hormone from outside the body. A licensed provider decides whether it is appropriate, and the page says that review may include baseline labs.",
+      "mechanismNotes": [
+        "The public page says sermorelin binds GHRH receptors on the anterior pituitary.",
+        "The page describes the intended pattern as a pulse of growth hormone, often timed to bedtime, with hypothalamic feedback still in place."
+      ],
+      "process": [
+        "A person can start from the peptides assessment for the growth-hormone category.",
+        "A licensed provider reviews history and decides whether sermorelin is appropriate.",
+        "The peptides page says authorized treatments are compounded by a licensed U.S. pharmacy and shipped."
+      ],
+      "safetyNotes": [
+        "The public page says sermorelin is not appropriate for anyone pregnant, breastfeeding, or planning pregnancy.",
+        "The page also lists active or suspected malignancy, a pituitary tumor, acute or critical illness, and hypersensitivity to the peptide as situations where it is not appropriate."
+      ],
+      "intakeProtocol": null,
+      "assessmentUrl": "https://one80rx.com/peptides/eligibility?category=gh_axis",
+      "sourceUrls": ["https://one80rx.com/peptides/sermorelin"],
+      "relatedResourceSlugs": []
+    },
+    {
+      "slug": "nad",
+      "name": "NAD+",
+      "kind": "medication",
+      "form": "The public page describes compounded NAD+. NAD+ is a coenzyme, not a peptide.",
+      "summary": "NAD+ (nicotinamide adenine dinucleotide) is a coenzyme described on a public One80Rx page. The page states it is not a peptide. A licensed provider decides whether compounded NAD+ is appropriate.",
+      "whatItIs": "NAD+ is a coenzyme present in living cells. It carries electrons in reactions that convert food and oxygen into usable energy. The public One80Rx page says NAD+ is not a peptide and is not a hormone. A licensed provider reviews history and decides whether compounded NAD+ is appropriate.",
+      "mechanismNotes": [
+        "The public page describes NAD+ as working in core cellular metabolism rather than at a single hormone receptor.",
+        "The page says dosing and route are set by the provider."
+      ],
+      "process": [
+        "A person can start from the peptides assessment for the cognitive and neurological category, which is the link published beside NAD+.",
+        "A licensed provider reviews history and decides whether compounded NAD+ is appropriate.",
+        "The peptides page says authorized treatments are compounded by a licensed U.S. pharmacy and shipped."
+      ],
+      "safetyNotes": [
+        "The public page says NAD+ is not appropriate for anyone who is pregnant or breastfeeding, or for people with a known hypersensitivity to NAD+ or its precursors."
+      ],
+      "intakeProtocol": null,
+      "assessmentUrl": "https://one80rx.com/peptides/eligibility?category=neuro",
+      "sourceUrls": ["https://one80rx.com/peptides/nad", "https://one80rx.com/peptides"],
+      "relatedResourceSlugs": ["what-is-nad"]
+    },
+    {
+      "slug": "pt-141",
+      "name": "PT-141",
+      "kind": "medication",
+      "form": "The public page describes an as-needed subcutaneous injection. The generic name on the page is bremelanotide.",
+      "summary": "PT-141 (bremelanotide) is a melanocortin-receptor agonist described on a public One80Rx page. It is prescribed only when a licensed provider decides it is appropriate.",
+      "whatItIs": "PT-141 (bremelanotide) is a melanocortin-receptor agonist. The public page says it has been studied for sexual desire and arousal and that it is thought to act on central melanocortin pathways rather than on blood flow. The page says it is used as a subcutaneous injection ahead of intimacy, and only when a licensed provider determines it is clinically appropriate.",
+      "mechanismNotes": [
+        "The public page says bremelanotide binds melanocortin receptors, chiefly MC4R.",
+        "The page describes use as episodic and as-needed, not as a daily medicine."
+      ],
+      "process": [
+        "A person can start from the peptides assessment for the sexual-health category.",
+        "A licensed provider reviews history, including blood pressure and cardiovascular history, and decides whether PT-141 is appropriate.",
+        "The peptides page says authorized treatments are compounded by a licensed U.S. pharmacy and shipped."
+      ],
+      "safetyNotes": [
+        "The public page says PT-141 is not appropriate for people with uncontrolled or poorly managed high blood pressure, known cardiovascular disease, or for anyone who is pregnant, nursing, or trying to conceive."
+      ],
+      "intakeProtocol": null,
+      "assessmentUrl": "https://one80rx.com/peptides/eligibility?category=sexual_health",
+      "sourceUrls": ["https://one80rx.com/peptides/pt-141"],
+      "relatedResourceSlugs": []
+    },
+    {
+      "slug": "peptides",
+      "name": "Peptide therapies",
+      "kind": "catalog",
+      "form": null,
+      "summary": "The peptides page is a public catalog of therapies One80Rx lists. It is not itself a medication. A licensed provider decides whether any listed treatment is appropriate.",
+      "whatItIs": "The peptides page is a catalog. It links to semaglutide, tirzepatide, GLP-1 microdose, GLP-1 oral, sermorelin, NAD+, and PT-141. A licensed provider reviews every request and authorizes treatment only if it is appropriate.",
+      "mechanismNotes": [],
+      "process": [
+        "Complete a short assessment. The peptides page says the questions are tailored to the therapy chosen.",
+        "A licensed provider reviews the request. The page says every order is evaluated and approved only if it is right for the person.",
+        "If authorized, the page says the treatment is compounded by a licensed U.S. pharmacy and shipped."
+      ],
+      "safetyNotes": [
+        "The peptides page says individual results vary, that all treatments require a medical assessment, and that they are prescribed only if clinically appropriate by a licensed provider.",
+        "One80Rx states that compounded medications are not FDA-approved."
+      ],
+      "intakeProtocol": null,
+      "assessmentUrl": "https://one80rx.com/peptides/eligibility",
+      "sourceUrls": ["https://one80rx.com/peptides"],
+      "relatedResourceSlugs": ["what-is-bpc-157", "what-is-nad"],
+      "catalogSlugs": [
+        "semaglutide",
+        "tirzepatide",
+        "glp-1-microdose",
+        "glp-1-oral",
+        "sermorelin",
+        "nad",
+        "pt-141"
+      ]
+    }
+  ]
+}

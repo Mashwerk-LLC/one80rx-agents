@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.one80rx/treatments",
+  "title": "One80Rx Treatments",
+  "description": "Read-only One80Rx treatment facts for AI agents. Not medical advice.",
+  "version": "1.0.0",
+  "websiteUrl": "https://agents.one80rx.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agents.one80rx.com/mcp"
+    }
+  ]
+}

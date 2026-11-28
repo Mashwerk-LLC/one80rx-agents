@@ -1,0 +1,946 @@
+{
+  "reviewedOn": "2026-11-28",
+  "disclaimer": "Answers from One80Rx Learn are copied from FAQPage structured data on the linked guide. Program answers are copied from the public treatment pages. A licensed provider decides whether any treatment is appropriate. These answers are not medical advice.",
+  "omittedProgramQuestions": "Two questions shown on the treatment pages were left out of this file because they discuss charges or cancellation billing.",
+  "faqs": [
+    {
+      "id": "program-structure",
+      "origin": "one80rx.com",
+      "question": "How is a One80Rx program structured?",
+      "answer": "Every program begins with an online consultation. If your provider authorizes treatment, your protocol is prepared by a partner compounding pharmacy and delivered direct to your door, with structured check-ins and direct messaging access to your provider throughout.",
+      "sourceUrls": [
+        "https://one80rx.com/treatments/semaglutide",
+        "https://one80rx.com/treatments/tirzepatide",
+        "https://one80rx.com/treatments/glp-1-microdose"
+      ]
+    },
+    {
+      "id": "where-we-operate",
+      "origin": "one80rx.com",
+      "question": "Where do you operate?",
+      "answer": "One80Rx operates via telehealth across the states where we operate.",
+      "sourceUrls": [
+        "https://one80rx.com/treatments/semaglutide",
+        "https://one80rx.com/treatments/tirzepatide",
+        "https://one80rx.com/treatments/glp-1-microdose"
+      ],
+      "note": "The public answer does not list states. Availability has to be confirmed in the intake."
+    },
+    {
+      "id": "who-reviews",
+      "origin": "one80rx.com",
+      "question": "Who reviews my consultation?",
+      "answer": "Your consultation is reviewed and authorized by a licensed provider. Every patient receives consistent, licensed clinical care with direct messaging access.",
+      "sourceUrls": [
+        "https://one80rx.com/treatments/semaglutide",
+        "https://one80rx.com/treatments/tirzepatide",
+        "https://one80rx.com/treatments/glp-1-microdose"
+      ]
+    },
+    {
+      "id": "information-private",
+      "origin": "one80rx.com",
+      "question": "Is my information private?",
+      "answer": "Yes. One80Rx is HIPAA compliant. Your medical information is shared only with your assigned provider and the dispensing pharmacy. We never sell or share your data.",
+      "sourceUrls": [
+        "https://one80rx.com/treatments/semaglutide",
+        "https://one80rx.com/treatments/tirzepatide",
+        "https://one80rx.com/treatments/glp-1-microdose"
+      ],
+      "additionalContext": {
+        "text": "The HIPAA Notice says that although One80Rx LLC is not technically a Covered Entity under HIPAA, One80Rx LLC has voluntarily elected to substantially comply with the privacy and security standards established by HIPAA.",
+        "sourceUrl": "https://one80rx.com/hipaa"
+      }
+    },
+    {
+      "id": "what-is-nad--what-is-nad",
+      "origin": "learn.one80rx.com",
+      "question": "What is NAD+?",
+      "answer": "NAD+ (nicotinamide adenine dinucleotide) is a naturally occurring coenzyme found in cells throughout the body. The body makes it from vitamin B3 (niacin) and the amino acid tryptophan, and more than 400 enzymes need it, including those that turn food into energy.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-is-nad/"
+      ],
+      "resourceSlug": "what-is-nad"
+    },
+    {
+      "id": "what-is-nad--is-nad-a-peptide",
+      "origin": "learn.one80rx.com",
+      "question": "Is NAD+ a peptide?",
+      "answer": "No. NAD+ is a coenzyme made of two nucleotides, not a chain of amino acids. It is often discussed alongside peptides in longevity care, but it is a different kind of molecule.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-is-nad/"
+      ],
+      "resourceSlug": "what-is-nad"
+    },
+    {
+      "id": "what-is-nad--do-nad-levels-drop-with-age",
+      "origin": "learn.one80rx.com",
+      "question": "Do NAD+ levels drop with age?",
+      "answer": "Research suggests NAD+ levels gradually decline with age in multiple tissues in rodents and humans. Scientists are still studying whether raising NAD+ changes health outcomes in people.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-is-nad/"
+      ],
+      "resourceSlug": "what-is-nad"
+    },
+    {
+      "id": "what-is-nad--do-nad-supplements-work",
+      "origin": "learn.one80rx.com",
+      "question": "Do NAD+ supplements work?",
+      "answer": "Oral precursors such as nicotinamide riboside and nicotinamide mononucleotide raise NAD+ levels in blood in clinical trials, but most trials are small and have found few clinically relevant benefits so far.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-is-nad/"
+      ],
+      "resourceSlug": "what-is-nad"
+    },
+    {
+      "id": "what-is-nad--is-iv-or-injectable-nad-fda-approved",
+      "origin": "learn.one80rx.com",
+      "question": "Is IV or injectable NAD+ FDA-approved?",
+      "answer": "No. Injectable and IV NAD+ are not FDA-approved for anti-aging or longevity. Compounded NAD+ is not FDA-approved, and NAD is listed by FDA as a 503A bulk drug substance still under evaluation.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-is-nad/"
+      ],
+      "resourceSlug": "what-is-nad"
+    },
+    {
+      "id": "what-is-nad--is-nad-iv-therapy-safe",
+      "origin": "learn.one80rx.com",
+      "question": "Is NAD+ IV therapy safe?",
+      "answer": "Human safety data are limited. One small 2019 pilot in 8 men reported no adverse events during a 6-hour infusion, but that is far too small to establish safety. Talk with a licensed provider before trying it.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-is-nad/"
+      ],
+      "resourceSlug": "what-is-nad"
+    },
+    {
+      "id": "what-is-bpc-157--what-is-bpc-157",
+      "origin": "learn.one80rx.com",
+      "question": "What is BPC-157?",
+      "answer": "BPC-157 is a synthetic 15-amino-acid peptide based on a sequence from a protein found in human gastric juice. It is an investigational substance and is not FDA-approved for any medical use.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-is-bpc-157/"
+      ],
+      "resourceSlug": "what-is-bpc-157"
+    },
+    {
+      "id": "what-is-bpc-157--is-bpc-157-fda-approved",
+      "origin": "learn.one80rx.com",
+      "question": "Is BPC-157 FDA-approved?",
+      "answer": "No. BPC-157 is not approved by the FDA or any other national health authority for human use. An October 2026 HHS enforcement discretion policy covers certain 503A compounding of BPC-157 acetate under strict conditions, but HHS states that this is not approval and does not add BPC-157 to the 503A bulks list.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-is-bpc-157/"
+      ],
+      "resourceSlug": "what-is-bpc-157"
+    },
+    {
+      "id": "what-is-bpc-157--is-there-human-research-on-bpc-157",
+      "origin": "learn.one80rx.com",
+      "question": "Is there human research on BPC-157?",
+      "answer": "Very little. A 2025 systematic review found 35 preclinical studies and 1 clinical study. A 2026 systematic review found 3 small human studies with 30 participants in total and rated the certainty of evidence as very low.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-is-bpc-157/"
+      ],
+      "resourceSlug": "what-is-bpc-157"
+    },
+    {
+      "id": "what-is-bpc-157--what-are-the-side-effects-of-bpc-157",
+      "origin": "learn.one80rx.com",
+      "question": "What are the side effects of BPC-157?",
+      "answer": "Human safety data are limited, so the side-effect profile is not well established. FDA has noted possible immunogenicity and peptide impurity concerns, and products sold online as research use only may have unknown quality or contamination.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-is-bpc-157/"
+      ],
+      "resourceSlug": "what-is-bpc-157"
+    },
+    {
+      "id": "what-is-bpc-157--can-athletes-use-bpc-157",
+      "origin": "learn.one80rx.com",
+      "question": "Can athletes use BPC-157?",
+      "answer": "BPC-157 is prohibited at all times, in and out of competition, under the World Anti-Doping Agency's S0 non-approved substances category. Athletes subject to drug testing should check their organization's rules.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-is-bpc-157/"
+      ],
+      "resourceSlug": "what-is-bpc-157"
+    },
+    {
+      "id": "what-is-bpc-157--is-there-an-established-bpc-157-dose",
+      "origin": "learn.one80rx.com",
+      "question": "Is there an established BPC-157 dose?",
+      "answer": "No. Because BPC-157 is not FDA-approved and human studies are very limited, there is no FDA-established dose. Any decision about BPC-157 should be made with a licensed provider.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-is-bpc-157/"
+      ],
+      "resourceSlug": "what-is-bpc-157"
+    },
+    {
+      "id": "what-are-compounded-glp-1-medications-with-b12-or-glycine--what-is-a-compounded-glp-1-medication-with-b12-or-glycine",
+      "origin": "learn.one80rx.com",
+      "question": "What is a compounded GLP-1 medication with B12 or glycine?",
+      "answer": "It is a custom-prepared semaglutide or tirzepatide product mixed with vitamin B12 (cyanocobalamin), the amino acid glycine, or both. Compounded drugs are not FDA-approved, and FDA has not reviewed these combinations for safety, effectiveness, or quality.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-are-compounded-glp-1-medications-with-b12-or-glycine/"
+      ],
+      "resourceSlug": "what-are-compounded-glp-1-medications-with-b12-or-glycine"
+    },
+    {
+      "id": "what-are-compounded-glp-1-medications-with-b12-or-glycine--are-compounded-glp-1-medications-fda-approved",
+      "origin": "learn.one80rx.com",
+      "question": "Are compounded GLP-1 medications FDA-approved?",
+      "answer": "No. FDA does not review compounded drugs for safety, effectiveness, or quality before they are marketed. Compounding can still be appropriate when an FDA-approved drug cannot meet a patient’s medical need, but a compounded product is not the same as an FDA-approved or generic drug.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-are-compounded-glp-1-medications-with-b12-or-glycine/"
+      ],
+      "resourceSlug": "what-are-compounded-glp-1-medications-with-b12-or-glycine"
+    },
+    {
+      "id": "what-are-compounded-glp-1-medications-with-b12-or-glycine--does-adding-b12-or-glycine-reduce-glp-1-side-effects",
+      "origin": "learn.one80rx.com",
+      "question": "Does adding B12 or glycine reduce GLP-1 side effects?",
+      "answer": "FDA has said the safety and effectiveness of combining semaglutide with other ingredients, including vitamin B12, has not been established. We did not find FDA-reviewed clinical evidence that adding glycine reduces nausea or other GLP-1 side effects. If you have a B12 deficiency, it can be treated separately.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-are-compounded-glp-1-medications-with-b12-or-glycine/"
+      ],
+      "resourceSlug": "what-are-compounded-glp-1-medications-with-b12-or-glycine"
+    },
+    {
+      "id": "what-are-compounded-glp-1-medications-with-b12-or-glycine--is-compounding-still-allowed-now-that-the-shortages-are-over",
+      "origin": "learn.one80rx.com",
+      "question": "Is compounding still allowed now that the shortages are over?",
+      "answer": "FDA resolved the tirzepatide injection shortage on December 19, 2024, and the semaglutide injection shortage on February 21, 2025. Temporary enforcement discretion after those dates has ended. Compounding remains subject to 503A and 503B conditions, including limits on making copies of commercially available drugs. A provider can explain how that applies to you.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-are-compounded-glp-1-medications-with-b12-or-glycine/"
+      ],
+      "resourceSlug": "what-are-compounded-glp-1-medications-with-b12-or-glycine"
+    },
+    {
+      "id": "what-are-compounded-glp-1-medications-with-b12-or-glycine--what-dosing-mistakes-happen-with-compounded-vials",
+      "origin": "learn.one80rx.com",
+      "question": "What dosing mistakes happen with compounded vials?",
+      "answer": "FDA has reported overdoses, some requiring hospitalization, when patients or providers mixed up units, milliliters, and milligrams, or used a syringe that was much larger than the intended dose. Some people received five to 20 times the intended amount. Confirm the dose in milligrams and the volume in milliliters before you inject.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-are-compounded-glp-1-medications-with-b12-or-glycine/"
+      ],
+      "resourceSlug": "what-are-compounded-glp-1-medications-with-b12-or-glycine"
+    },
+    {
+      "id": "what-are-compounded-glp-1-medications-with-b12-or-glycine--what-are-the-alternatives-to-a-compounded-glp-1-with-additives",
+      "origin": "learn.one80rx.com",
+      "question": "What are the alternatives to a compounded GLP-1 with additives?",
+      "answer": "Options include an FDA-approved injectable semaglutide or tirzepatide product, or an FDA-approved daily tablet form of semaglutide. A documented B12 deficiency can be treated with food, a supplement, or a prescription B12 product given separately. A licensed provider can help you compare these options.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-are-compounded-glp-1-medications-with-b12-or-glycine/"
+      ],
+      "resourceSlug": "what-are-compounded-glp-1-medications-with-b12-or-glycine"
+    },
+    {
+      "id": "who-should-not-take-a-glp-1-medication--who-should-not-take-a-glp-1-medication",
+      "origin": "learn.one80rx.com",
+      "question": "Who should not take a GLP-1 medication?",
+      "answer": "FDA labels for semaglutide and tirzepatide say not to use them if you or a family member has had medullary thyroid carcinoma (MTC), if you have MEN 2, or if you have had a serious allergic reaction to the medicine or its ingredients.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/who-should-not-take-a-glp-1-medication/"
+      ],
+      "resourceSlug": "who-should-not-take-a-glp-1-medication"
+    },
+    {
+      "id": "who-should-not-take-a-glp-1-medication--can-i-take-a-glp-1-medication-if-i-had-pancreatitis",
+      "origin": "learn.one80rx.com",
+      "question": "Can I take a GLP-1 medication if I had pancreatitis?",
+      "answer": "Pancreatitis history is not listed as a contraindication, but both labels ask you to tell your provider about pancreas problems, and say to stop the medicine if pancreatitis is suspected. Your provider decides whether it is appropriate.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/who-should-not-take-a-glp-1-medication/"
+      ],
+      "resourceSlug": "who-should-not-take-a-glp-1-medication"
+    },
+    {
+      "id": "who-should-not-take-a-glp-1-medication--can-i-take-a-glp-1-medication-with-thyroid-problems",
+      "origin": "learn.one80rx.com",
+      "question": "Can I take a GLP-1 medication with thyroid problems?",
+      "answer": "The labels specifically rule out a personal or family history of MTC and MEN 2. Tell your provider about any other thyroid condition so they can review it with your full history.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/who-should-not-take-a-glp-1-medication/"
+      ],
+      "resourceSlug": "who-should-not-take-a-glp-1-medication"
+    },
+    {
+      "id": "who-should-not-take-a-glp-1-medication--do-glp-1-medications-affect-birth-control-pills",
+      "origin": "learn.one80rx.com",
+      "question": "Do GLP-1 medications affect birth control pills?",
+      "answer": "The tirzepatide label says birth control pills taken by mouth may not work as well. It advises a non-oral method, or adding a barrier method, for 4 weeks after starting and after each dose increase.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/who-should-not-take-a-glp-1-medication/"
+      ],
+      "resourceSlug": "who-should-not-take-a-glp-1-medication"
+    },
+    {
+      "id": "who-should-not-take-a-glp-1-medication--should-i-stop-a-glp-1-medication-before-surgery",
+      "origin": "learn.one80rx.com",
+      "question": "Should I stop a GLP-1 medication before surgery?",
+      "answer": "Tell your surgeon and anesthesia team that you take it. The labels report pulmonary aspiration with general anesthesia or deep sedation. Do not stop or change your dose on your own; your providers will give instructions.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/who-should-not-take-a-glp-1-medication/"
+      ],
+      "resourceSlug": "who-should-not-take-a-glp-1-medication"
+    },
+    {
+      "id": "who-should-not-take-a-glp-1-medication--can-teenagers-take-glp-1-medications",
+      "origin": "learn.one80rx.com",
+      "question": "Can teenagers take GLP-1 medications?",
+      "answer": "The semaglutide injection label includes some uses for ages 12 and older. The tirzepatide label says safety and effectiveness in children have not been established.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/who-should-not-take-a-glp-1-medication/"
+      ],
+      "resourceSlug": "who-should-not-take-a-glp-1-medication"
+    },
+    {
+      "id": "how-do-you-inject-a-glp-1-medication--where-are-the-glp-1-injection-sites",
+      "origin": "learn.one80rx.com",
+      "question": "Where are the GLP-1 injection sites?",
+      "answer": "FDA labels for semaglutide and tirzepatide name three areas: the stomach area (abdomen), the thigh, and the upper arm. The injection goes under the skin, not into a muscle or vein. For tirzepatide, another person should inject the back of the upper arm.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-do-you-inject-a-glp-1-medication/"
+      ],
+      "resourceSlug": "how-do-you-inject-a-glp-1-medication"
+    },
+    {
+      "id": "how-do-you-inject-a-glp-1-medication--can-i-inject-in-the-same-spot-every-week",
+      "origin": "learn.one80rx.com",
+      "question": "Can I inject in the same spot every week?",
+      "answer": "No. Both labels say to rotate injection sites with each dose. You can use the same body area, but pick a different spot within it each week.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-do-you-inject-a-glp-1-medication/"
+      ],
+      "resourceSlug": "how-do-you-inject-a-glp-1-medication"
+    },
+    {
+      "id": "how-do-you-inject-a-glp-1-medication--what-time-of-day-should-i-inject-a-glp-1-medication",
+      "origin": "learn.one80rx.com",
+      "question": "What time of day should I inject a GLP-1 medication?",
+      "answer": "Any time of day, with or without meals. The semaglutide label says to inject on the same day each week. The time of day can change without changing the dose.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-do-you-inject-a-glp-1-medication/"
+      ],
+      "resourceSlug": "how-do-you-inject-a-glp-1-medication"
+    },
+    {
+      "id": "how-do-you-inject-a-glp-1-medication--is-it-normal-to-have-redness-or-itching-at-the-injection-site",
+      "origin": "learn.one80rx.com",
+      "question": "Is it normal to have redness or itching at the injection site?",
+      "answer": "Injection site reactions such as redness, itching, or irritation are a known side effect on both labels. Talk to your provider if a reaction bothers you or does not go away, and get medical help right away for signs of a serious allergic reaction.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-do-you-inject-a-glp-1-medication/"
+      ],
+      "resourceSlug": "how-do-you-inject-a-glp-1-medication"
+    },
+    {
+      "id": "how-do-you-inject-a-glp-1-medication--can-i-throw-used-glp-1-pens-in-the-trash",
+      "origin": "learn.one80rx.com",
+      "question": "Can I throw used GLP-1 pens in the trash?",
+      "answer": "Not loose. Put used pens and needles in an FDA-cleared sharps container right away, then follow your community guidelines to get rid of the container when it is about three-quarters full.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-do-you-inject-a-glp-1-medication/"
+      ],
+      "resourceSlug": "how-do-you-inject-a-glp-1-medication"
+    },
+    {
+      "id": "how-do-you-inject-a-glp-1-medication--should-i-use-a-glp-1-pen-that-looks-cloudy",
+      "origin": "learn.one80rx.com",
+      "question": "Should I use a GLP-1 pen that looks cloudy?",
+      "answer": "No. Semaglutide should look clear and colorless, and tirzepatide clear and colorless to slightly yellow. Do not use either if it is cloudy, discolored, has particles, or has been frozen.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-do-you-inject-a-glp-1-medication/"
+      ],
+      "resourceSlug": "how-do-you-inject-a-glp-1-medication"
+    },
+    {
+      "id": "how-should-you-store-glp-1-medication--do-glp-1-injections-need-to-be-refrigerated",
+      "origin": "learn.one80rx.com",
+      "question": "Do GLP-1 injections need to be refrigerated?",
+      "answer": "Yes, before use. FDA labels for semaglutide and tirzepatide injections say to store them in the refrigerator at 36°F to 46°F (2°C to 8°C) in the original carton. Each label allows a limited number of days at room temperature up to 86°F.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-should-you-store-glp-1-medication/"
+      ],
+      "resourceSlug": "how-should-you-store-glp-1-medication"
+    },
+    {
+      "id": "how-should-you-store-glp-1-medication--how-long-can-semaglutide-stay-out-of-the-fridge",
+      "origin": "learn.one80rx.com",
+      "question": "How long can semaglutide stay out of the fridge?",
+      "answer": "The semaglutide label allows single-dose pens or syringes to be kept at 46°F to 86°F for up to 28 days before the cap is removed. Its multi-dose pen can be stored for 56 days after first use at 59°F to 86°F or in the refrigerator.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-should-you-store-glp-1-medication/"
+      ],
+      "resourceSlug": "how-should-you-store-glp-1-medication"
+    },
+    {
+      "id": "how-should-you-store-glp-1-medication--how-long-can-tirzepatide-stay-out-of-the-fridge",
+      "origin": "learn.one80rx.com",
+      "question": "How long can tirzepatide stay out of the fridge?",
+      "answer": "The tirzepatide label allows single-dose pens and vials to be stored unrefrigerated up to 86°F for a total of 21 days. Multi-dose pens and vials can be kept at room temperature for up to 30 days.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-should-you-store-glp-1-medication/"
+      ],
+      "resourceSlug": "how-should-you-store-glp-1-medication"
+    },
+    {
+      "id": "how-should-you-store-glp-1-medication--can-i-use-a-glp-1-pen-that-froze",
+      "origin": "learn.one80rx.com",
+      "question": "Can I use a GLP-1 pen that froze?",
+      "answer": "No. Both labels say not to freeze the medication and not to use it if it has been frozen, even after it thaws. Contact your pharmacist about a replacement.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-should-you-store-glp-1-medication/"
+      ],
+      "resourceSlug": "how-should-you-store-glp-1-medication"
+    },
+    {
+      "id": "how-should-you-store-glp-1-medication--can-glp-1-pens-go-in-checked-luggage",
+      "origin": "learn.one80rx.com",
+      "question": "Can GLP-1 pens go in checked luggage?",
+      "answer": "It is safer to keep them in your carry-on. Checked bags can get too hot or too cold. Keep pens in the original labeled carton, and bring a letter from your provider to make security easier.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-should-you-store-glp-1-medication/"
+      ],
+      "resourceSlug": "how-should-you-store-glp-1-medication"
+    },
+    {
+      "id": "how-should-you-store-glp-1-medication--how-should-oral-semaglutide-tablets-be-stored",
+      "origin": "learn.one80rx.com",
+      "question": "How should oral semaglutide tablets be stored?",
+      "answer": "At room temperature, 68°F to 77°F, in the original bottle to protect them from moisture. Short excursions between 59°F and 86°F are allowed.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-should-you-store-glp-1-medication/"
+      ],
+      "resourceSlug": "how-should-you-store-glp-1-medication"
+    },
+    {
+      "id": "what-happens-if-you-miss-a-glp-1-dose--what-happens-if-you-miss-a-glp-1-dose",
+      "origin": "learn.one80rx.com",
+      "question": "What happens if you miss a GLP-1 dose?",
+      "answer": "FDA labels give a time window. For weekly semaglutide injections, take the missed dose if your next dose is more than 2 days away; otherwise skip it. For tirzepatide, take it within 4 days of the missed dose; otherwise skip it. Then resume your usual schedule.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-happens-if-you-miss-a-glp-1-dose/"
+      ],
+      "resourceSlug": "what-happens-if-you-miss-a-glp-1-dose"
+    },
+    {
+      "id": "what-happens-if-you-miss-a-glp-1-dose--should-i-double-my-next-glp-1-dose-if-i-missed-one",
+      "origin": "learn.one80rx.com",
+      "question": "Should I double my next GLP-1 dose if I missed one?",
+      "answer": "No. The labels say to take the single missed dose within the allowed window or skip it. The FDA has received adverse event reports linked to GLP-1 dosing errors, so never take extra to catch up.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-happens-if-you-miss-a-glp-1-dose/"
+      ],
+      "resourceSlug": "what-happens-if-you-miss-a-glp-1-dose"
+    },
+    {
+      "id": "what-happens-if-you-miss-a-glp-1-dose--can-i-take-my-weekly-glp-1-shot-a-day-late",
+      "origin": "learn.one80rx.com",
+      "question": "Can I take my weekly GLP-1 shot a day late?",
+      "answer": "Usually yes. A one-day delay falls inside both label windows: semaglutide allows it when the next dose is more than 2 days away, and tirzepatide allows it within 4 days. Then return to your regular day.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-happens-if-you-miss-a-glp-1-dose/"
+      ],
+      "resourceSlug": "what-happens-if-you-miss-a-glp-1-dose"
+    },
+    {
+      "id": "what-happens-if-you-miss-a-glp-1-dose--what-if-i-missed-two-weeks-of-my-glp-1-medication",
+      "origin": "learn.one80rx.com",
+      "question": "What if I missed two weeks of my GLP-1 medication?",
+      "answer": "Contact your provider before the next dose. The semaglutide label says to restart dose escalation at a lower dose after 2 or more consecutive missed doses, to lower the risk of digestive side effects.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-happens-if-you-miss-a-glp-1-dose/"
+      ],
+      "resourceSlug": "what-happens-if-you-miss-a-glp-1-dose"
+    },
+    {
+      "id": "what-happens-if-you-miss-a-glp-1-dose--can-i-change-the-day-i-take-my-glp-1-injection",
+      "origin": "learn.one80rx.com",
+      "question": "Can I change the day I take my GLP-1 injection?",
+      "answer": "For tirzepatide, the label allows changing your weekly day as long as doses are at least 3 days (72 hours) apart. For other GLP-1 medications, ask your provider before switching.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-happens-if-you-miss-a-glp-1-dose/"
+      ],
+      "resourceSlug": "what-happens-if-you-miss-a-glp-1-dose"
+    },
+    {
+      "id": "what-happens-if-you-miss-a-glp-1-dose--what-if-i-miss-a-daily-oral-semaglutide-tablet",
+      "origin": "learn.one80rx.com",
+      "question": "What if I miss a daily oral semaglutide tablet?",
+      "answer": "The FDA label says to skip the missed tablet and take the next dose the following day. Do not take two tablets on the same day.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-happens-if-you-miss-a-glp-1-dose/"
+      ],
+      "resourceSlug": "what-happens-if-you-miss-a-glp-1-dose"
+    },
+    {
+      "id": "how-do-glp-1-medications-work--how-do-glp-1-medications-work",
+      "origin": "learn.one80rx.com",
+      "question": "How do GLP-1 medications work?",
+      "answer": "GLP-1 medications mimic the natural gut hormone GLP-1. They activate GLP-1 receptors in the brain, pancreas, and digestive tract, helping regulate appetite and calorie intake, releasing insulin when blood sugar is elevated, lowering glucagon, and slowing stomach emptying.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-do-glp-1-medications-work/"
+      ],
+      "resourceSlug": "how-do-glp-1-medications-work"
+    },
+    {
+      "id": "how-do-glp-1-medications-work--what-does-glp-1-stand-for",
+      "origin": "learn.one80rx.com",
+      "question": "What does GLP-1 stand for?",
+      "answer": "GLP-1 stands for glucagon-like peptide-1, a hormone released by cells in the gut after eating. It helps control blood sugar after meals and slows stomach emptying.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-do-glp-1-medications-work/"
+      ],
+      "resourceSlug": "how-do-glp-1-medications-work"
+    },
+    {
+      "id": "how-do-glp-1-medications-work--is-tirzepatide-a-glp-1-medication",
+      "origin": "learn.one80rx.com",
+      "question": "Is tirzepatide a GLP-1 medication?",
+      "answer": "Tirzepatide activates the GLP-1 receptor and also the GIP receptor, so it is a dual GIP and GLP-1 receptor agonist. Semaglutide activates only the GLP-1 receptor.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-do-glp-1-medications-work/"
+      ],
+      "resourceSlug": "how-do-glp-1-medications-work"
+    },
+    {
+      "id": "how-do-glp-1-medications-work--do-glp-1-medications-cause-low-blood-sugar",
+      "origin": "learn.one80rx.com",
+      "question": "Do GLP-1 medications cause low blood sugar?",
+      "answer": "Their insulin effect is glucose-dependent, so it is strongest when blood sugar is elevated. The risk of low blood sugar rises when they are combined with insulin or medications that increase insulin release. Tell your provider about every medication you take.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-do-glp-1-medications-work/"
+      ],
+      "resourceSlug": "how-do-glp-1-medications-work"
+    },
+    {
+      "id": "how-do-glp-1-medications-work--why-are-glp-1-medications-often-taken-once-a-week",
+      "origin": "learn.one80rx.com",
+      "question": "Why are GLP-1 medications often taken once a week?",
+      "answer": "Long-acting GLP-1 medications bind to the blood protein albumin, which slows their breakdown. Semaglutide has a half-life of about one week and tirzepatide about 5 to 6 days, which supports weekly injections. A daily oral form of semaglutide also exists.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-do-glp-1-medications-work/"
+      ],
+      "resourceSlug": "how-do-glp-1-medications-work"
+    },
+    {
+      "id": "how-do-glp-1-medications-work--why-do-glp-1-medications-cause-nausea",
+      "origin": "learn.one80rx.com",
+      "question": "Why do GLP-1 medications cause nausea?",
+      "answer": "FDA labels state that these medications delay gastric emptying, so food stays in the stomach longer. This is linked to the digestive side effects, such as nausea, that are most common while doses are being stepped up.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-do-glp-1-medications-work/"
+      ],
+      "resourceSlug": "how-do-glp-1-medications-work"
+    },
+    {
+      "id": "what-are-the-side-effects-of-tirzepatide--what-are-the-most-common-side-effects-of-tirzepatide",
+      "origin": "learn.one80rx.com",
+      "question": "What are the most common side effects of tirzepatide?",
+      "answer": "The most common side effects are digestive: nausea, diarrhea, vomiting, constipation, abdominal pain, and indigestion. The FDA label also lists injection site reactions, fatigue, allergic-type reactions, burping, hair loss, and acid reflux in at least 5% of people taking tirzepatide.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-are-the-side-effects-of-tirzepatide/"
+      ],
+      "resourceSlug": "what-are-the-side-effects-of-tirzepatide"
+    },
+    {
+      "id": "what-are-the-side-effects-of-tirzepatide--how-long-do-tirzepatide-side-effects-last",
+      "origin": "learn.one80rx.com",
+      "question": "How long do tirzepatide side effects last?",
+      "answer": "According to the FDA label, most nausea, vomiting, and diarrhea happened during dose escalation and decreased over time. Experiences vary, so tell your provider if side effects persist, get worse, or make it hard to eat and drink.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-are-the-side-effects-of-tirzepatide/"
+      ],
+      "resourceSlug": "what-are-the-side-effects-of-tirzepatide"
+    },
+    {
+      "id": "what-are-the-side-effects-of-tirzepatide--does-tirzepatide-have-a-boxed-warning",
+      "origin": "learn.one80rx.com",
+      "question": "Does tirzepatide have a boxed warning?",
+      "answer": "Yes. Tirzepatide carries an FDA boxed warning about thyroid C-cell tumors seen in rats. It is not known whether this happens in humans. It should not be used by people with a personal or family history of medullary thyroid carcinoma or MEN 2.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-are-the-side-effects-of-tirzepatide/"
+      ],
+      "resourceSlug": "what-are-the-side-effects-of-tirzepatide"
+    },
+    {
+      "id": "what-are-the-side-effects-of-tirzepatide--are-tirzepatide-side-effects-worse-at-higher-doses",
+      "origin": "learn.one80rx.com",
+      "question": "Are tirzepatide side effects worse at higher doses?",
+      "answer": "Some are. In label data, nausea, diarrhea, and vomiting were reported more often at higher doses, and stopping treatment because of side effects rose from 4.8% at 5 mg to 6.7% at 15 mg, versus 3.4% on placebo.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-are-the-side-effects-of-tirzepatide/"
+      ],
+      "resourceSlug": "what-are-the-side-effects-of-tirzepatide"
+    },
+    {
+      "id": "what-are-the-side-effects-of-tirzepatide--does-tirzepatide-affect-birth-control-pills",
+      "origin": "learn.one80rx.com",
+      "question": "Does tirzepatide affect birth control pills?",
+      "answer": "It can. The FDA label advises people using oral contraceptives to switch to a non-oral method or add a barrier method for 4 weeks after starting tirzepatide and for 4 weeks after each dose increase. Talk with your provider about your options.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-are-the-side-effects-of-tirzepatide/"
+      ],
+      "resourceSlug": "what-are-the-side-effects-of-tirzepatide"
+    },
+    {
+      "id": "what-are-the-side-effects-of-tirzepatide--when-should-i-seek-urgent-care-while-taking-tirzepatide",
+      "origin": "learn.one80rx.com",
+      "question": "When should I seek urgent care while taking tirzepatide?",
+      "answer": "Seek urgent care for severe stomach pain that may spread to the back, signs of dehydration, trouble breathing, or swelling of the face, lips, or throat. Also tell your provider about a lump or swelling in your neck or trouble swallowing.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-are-the-side-effects-of-tirzepatide/"
+      ],
+      "resourceSlug": "what-are-the-side-effects-of-tirzepatide"
+    },
+    {
+      "id": "what-is-a-glp-1-plateau--what-is-a-glp-1-plateau",
+      "origin": "learn.one80rx.com",
+      "question": "What is a GLP-1 plateau?",
+      "answer": "A GLP-1 plateau is a period when body weight stays about the same while a person keeps taking a GLP-1 medication such as semaglutide or tirzepatide as prescribed. Clinical trials show weight changes tend to level off over time, so a plateau is a common, expected pattern.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-is-a-glp-1-plateau/"
+      ],
+      "resourceSlug": "what-is-a-glp-1-plateau"
+    },
+    {
+      "id": "what-is-a-glp-1-plateau--when-do-glp-1-plateaus-usually-happen",
+      "origin": "learn.one80rx.com",
+      "question": "When do GLP-1 plateaus usually happen?",
+      "answer": "Timing varies from person to person. In the two-year STEP 5 trial of semaglutide, weight changes plateaued after about week 60 and were maintained through week 104. Shorter flat stretches can also happen earlier, so clinicians look at trends over several weeks.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-is-a-glp-1-plateau/"
+      ],
+      "resourceSlug": "what-is-a-glp-1-plateau"
+    },
+    {
+      "id": "what-is-a-glp-1-plateau--why-does-weight-stop-changing-on-a-glp-1-medication",
+      "origin": "learn.one80rx.com",
+      "question": "Why does weight stop changing on a GLP-1 medication?",
+      "answer": "The body adapts. Research on energy balance found appetite rises as weight goes down, by roughly 100 calories a day per kilogram lost, which is a larger effect than the drop in calories burned. Over time these forces balance the medication's effect.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-is-a-glp-1-plateau/"
+      ],
+      "resourceSlug": "what-is-a-glp-1-plateau"
+    },
+    {
+      "id": "what-is-a-glp-1-plateau--should-i-increase-my-glp-1-dose-if-i-hit-a-plateau",
+      "origin": "learn.one80rx.com",
+      "question": "Should I increase my GLP-1 dose if I hit a plateau?",
+      "answer": "Do not change your dose on your own. FDA labels list specific step-up schedules and maintenance doses, and a provider chooses the maintenance dose based on your response and tolerability. Talk with your provider about any dosing questions.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-is-a-glp-1-plateau/"
+      ],
+      "resourceSlug": "what-is-a-glp-1-plateau"
+    },
+    {
+      "id": "what-is-a-glp-1-plateau--should-i-stop-my-glp-1-medication-during-a-plateau",
+      "origin": "learn.one80rx.com",
+      "question": "Should I stop my GLP-1 medication during a plateau?",
+      "answer": "Talk with your provider first. In the STEP 4 trial, people who switched from semaglutide to placebo regained weight over the following 48 weeks, while those who continued treatment did not. A plateau is a reason for a conversation, not a reason to stop.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-is-a-glp-1-plateau/"
+      ],
+      "resourceSlug": "what-is-a-glp-1-plateau"
+    },
+    {
+      "id": "what-is-a-glp-1-plateau--what-do-clinicians-look-at-during-a-plateau",
+      "origin": "learn.one80rx.com",
+      "question": "What do clinicians look at during a plateau?",
+      "answer": "Clinicians commonly review your dose schedule and whether doses were missed, nutrition and protein intake, physical activity, sleep, stress, other medications, and health conditions that can affect weight. Then they decide with you whether anything should change.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-is-a-glp-1-plateau/"
+      ],
+      "resourceSlug": "what-is-a-glp-1-plateau"
+    },
+    {
+      "id": "what-is-glp-1-microdosing--what-is-glp-1-microdosing",
+      "origin": "learn.one80rx.com",
+      "question": "What is GLP-1 microdosing?",
+      "answer": "GLP-1 microdosing is an informal term for taking a GLP-1 medication, such as semaglutide or tirzepatide, at doses below the FDA-labeled starting dose or at longer intervals than the label directs. A 2026 expert review describes it as typically 25% to 50% of the starting dose. It is off-label.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-is-glp-1-microdosing/"
+      ],
+      "resourceSlug": "what-is-glp-1-microdosing"
+    },
+    {
+      "id": "what-is-glp-1-microdosing--is-glp-1-microdosing-fda-approved",
+      "origin": "learn.one80rx.com",
+      "question": "Is GLP-1 microdosing FDA-approved?",
+      "answer": "No. FDA-approved labels list specific starting doses and step-up schedules, such as 0.25 mg weekly for semaglutide injection and 2.5 mg weekly for tirzepatide. Doses below those, or stretched schedules, are off-label and have not been reviewed by the FDA for safety or effectiveness.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-is-glp-1-microdosing/"
+      ],
+      "resourceSlug": "what-is-glp-1-microdosing"
+    },
+    {
+      "id": "what-is-glp-1-microdosing--does-glp-1-microdosing-work",
+      "origin": "learn.one80rx.com",
+      "question": "Does GLP-1 microdosing work?",
+      "answer": "No one knows yet. A 2026 commentary says high-quality clinical evidence is essentially absent, and a 2025 Diabetes Care article notes no clinical trials have validated microdosing. The American Association of Clinical Endocrinology recommends following FDA-approved dosing instead.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-is-glp-1-microdosing/"
+      ],
+      "resourceSlug": "what-is-glp-1-microdosing"
+    },
+    {
+      "id": "what-is-glp-1-microdosing--is-microdosing-safer-than-a-regular-glp-1-dose",
+      "origin": "learn.one80rx.com",
+      "question": "Is microdosing safer than a regular GLP-1 dose?",
+      "answer": "Not necessarily. Lower doses have not been studied, and splitting doses or measuring partial amounts can cause dosing errors. The FDA has received adverse event reports, some requiring hospitalization, linked to dosing errors with compounded semaglutide.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-is-glp-1-microdosing/"
+      ],
+      "resourceSlug": "what-is-glp-1-microdosing"
+    },
+    {
+      "id": "what-is-glp-1-microdosing--how-is-microdosing-different-from-titration",
+      "origin": "learn.one80rx.com",
+      "question": "How is microdosing different from titration?",
+      "answer": "Titration is the label's planned schedule: start at a set dose and raise it in steps at least 4 weeks apart to reduce stomach side effects. Microdosing goes below the starting dose or stretches intervals, outside the tested schedule.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-is-glp-1-microdosing/"
+      ],
+      "resourceSlug": "what-is-glp-1-microdosing"
+    },
+    {
+      "id": "what-is-glp-1-microdosing--should-i-try-microdosing-on-my-own",
+      "origin": "learn.one80rx.com",
+      "question": "Should I try microdosing on my own?",
+      "answer": "No. Do not change your dose without talking to your provider. If side effects are a concern, a licensed provider can discuss options such as slowing dose increases, and can help you measure each dose correctly.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-is-glp-1-microdosing/"
+      ],
+      "resourceSlug": "what-is-glp-1-microdosing"
+    },
+    {
+      "id": "what-should-you-eat-on-a-glp-1-medication--what-is-the-best-diet-on-a-glp-1-medication",
+      "origin": "learn.one80rx.com",
+      "question": "What is the best diet on a GLP-1 medication?",
+      "answer": "There is no single best diet. A 2025 joint advisory recommends small, regular meals of nutrient-dense, minimally processed foods: fruits, vegetables, whole grains, dairy, lean proteins, eggs, beans, nuts, and seeds, with protein eaten first and plenty of fluids.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-should-you-eat-on-a-glp-1-medication/"
+      ],
+      "resourceSlug": "what-should-you-eat-on-a-glp-1-medication"
+    },
+    {
+      "id": "what-should-you-eat-on-a-glp-1-medication--what-foods-should-i-avoid-on-a-glp-1-medication",
+      "origin": "learn.one80rx.com",
+      "question": "What foods should I avoid on a GLP-1 medication?",
+      "answer": "The joint advisory suggests limiting refined grains and added sugars, sugar-sweetened drinks, red and processed meats, most fast food, and sweet or savory snack foods. Large, greasy, or fried meals are also more likely to trigger nausea or vomiting.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-should-you-eat-on-a-glp-1-medication/"
+      ],
+      "resourceSlug": "what-should-you-eat-on-a-glp-1-medication"
+    },
+    {
+      "id": "what-should-you-eat-on-a-glp-1-medication--how-much-protein-should-i-eat-on-a-glp-1-medication",
+      "origin": "learn.one80rx.com",
+      "question": "How much protein should I eat on a GLP-1 medication?",
+      "answer": "Ask your provider for a personal target. The general adult recommendation is 0.8 g per kg of body weight per day, and higher targets of 1.2 to 1.6 g/kg have been proposed for people eating less. Intake should not fall below 0.4 to 0.5 g/kg.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-should-you-eat-on-a-glp-1-medication/"
+      ],
+      "resourceSlug": "what-should-you-eat-on-a-glp-1-medication"
+    },
+    {
+      "id": "what-should-you-eat-on-a-glp-1-medication--can-i-drink-alcohol-on-a-glp-1-medication",
+      "origin": "learn.one80rx.com",
+      "question": "Can I drink alcohol on a GLP-1 medication?",
+      "answer": "The 2025 joint advisory recommends keeping alcohol intake minimal. Because everyone's health history and medications are different, ask your provider what is safe for you before drinking while on treatment.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-should-you-eat-on-a-glp-1-medication/"
+      ],
+      "resourceSlug": "what-should-you-eat-on-a-glp-1-medication"
+    },
+    {
+      "id": "what-should-you-eat-on-a-glp-1-medication--do-i-need-vitamins-or-supplements-on-a-glp-1-medication",
+      "origin": "learn.one80rx.com",
+      "question": "Do I need vitamins or supplements on a GLP-1 medication?",
+      "answer": "Maybe. Because people often eat less, the joint advisory says providers can consider supplements for at-risk nutrients such as vitamin D, calcium, vitamin B12, or a multivitamin, tailored to each person. Talk with your provider before starting any.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-should-you-eat-on-a-glp-1-medication/"
+      ],
+      "resourceSlug": "what-should-you-eat-on-a-glp-1-medication"
+    },
+    {
+      "id": "what-should-you-eat-on-a-glp-1-medication--what-helps-with-nausea-from-a-glp-1-medication",
+      "origin": "learn.one80rx.com",
+      "question": "What helps with nausea from a GLP-1 medication?",
+      "answer": "Eat smaller meals, avoid going long stretches without food, and limit fatty or fried foods. Light options like soups, smoothies, yogurt, and ginger or peppermint tea may be easier to tolerate. Call your provider if vomiting or diarrhea won't stop.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-should-you-eat-on-a-glp-1-medication/"
+      ],
+      "resourceSlug": "what-should-you-eat-on-a-glp-1-medication"
+    },
+    {
+      "id": "what-are-the-side-effects-of-semaglutide--what-is-the-most-common-side-effect-of-semaglutide",
+      "origin": "learn.one80rx.com",
+      "question": "What is the most common side effect of semaglutide?",
+      "answer": "Nausea. In the FDA label's pooled adult trials of the once-weekly 2.4 mg injection, 44% of people on semaglutide reported nausea, compared with 16% on placebo. Diarrhea, vomiting, and constipation were the next most common.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-are-the-side-effects-of-semaglutide/"
+      ],
+      "resourceSlug": "what-are-the-side-effects-of-semaglutide"
+    },
+    {
+      "id": "what-are-the-side-effects-of-semaglutide--do-semaglutide-side-effects-go-away",
+      "origin": "learn.one80rx.com",
+      "question": "Do semaglutide side effects go away?",
+      "answer": "For many people, stomach side effects ease with time. A pooled analysis of large trials found most were mild to moderate, temporary, and most frequent during or shortly after dose increases. Tell your provider if symptoms are severe or don't go away.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-are-the-side-effects-of-semaglutide/"
+      ],
+      "resourceSlug": "what-are-the-side-effects-of-semaglutide"
+    },
+    {
+      "id": "what-are-the-side-effects-of-semaglutide--when-should-i-call-my-provider-about-side-effects",
+      "origin": "learn.one80rx.com",
+      "question": "When should I call my provider about side effects?",
+      "answer": "Call promptly for severe or lasting stomach pain, ongoing vomiting or diarrhea, signs of dehydration, yellow skin or eyes, vision changes, or a racing heartbeat at rest. Get emergency care for swelling of the face or throat or trouble breathing.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-are-the-side-effects-of-semaglutide/"
+      ],
+      "resourceSlug": "what-are-the-side-effects-of-semaglutide"
+    },
+    {
+      "id": "what-are-the-side-effects-of-semaglutide--can-semaglutide-cause-low-blood-sugar",
+      "origin": "learn.one80rx.com",
+      "question": "Can semaglutide cause low blood sugar?",
+      "answer": "It can, especially when used with insulin or a sulfonylurea. The FDA label notes a higher risk in that case, and your provider may lower those doses. Learn the signs, such as shakiness, sweating, and confusion.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-are-the-side-effects-of-semaglutide/"
+      ],
+      "resourceSlug": "what-are-the-side-effects-of-semaglutide"
+    },
+    {
+      "id": "what-are-the-side-effects-of-semaglutide--why-does-semaglutide-cause-nausea",
+      "origin": "learn.one80rx.com",
+      "question": "Why does semaglutide cause nausea?",
+      "answer": "Semaglutide slows how quickly your stomach empties, which can cause fullness and nausea, especially as the dose rises. That's why the dose increases slowly. Smaller meals and steady fluids may help.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-are-the-side-effects-of-semaglutide/"
+      ],
+      "resourceSlug": "what-are-the-side-effects-of-semaglutide"
+    },
+    {
+      "id": "what-are-the-side-effects-of-semaglutide--should-i-tell-my-surgeon-i-take-semaglutide",
+      "origin": "learn.one80rx.com",
+      "question": "Should I tell my surgeon I take semaglutide?",
+      "answer": "Yes. Semaglutide slows stomach emptying, and the FDA label says to tell your healthcare providers before any planned surgery or procedure that needs anesthesia or deep sedation.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/what-are-the-side-effects-of-semaglutide/"
+      ],
+      "resourceSlug": "what-are-the-side-effects-of-semaglutide"
+    },
+    {
+      "id": "how-does-tirzepatide-dosing-work--what-is-the-starting-dose-of-tirzepatide",
+      "origin": "learn.one80rx.com",
+      "question": "What is the starting dose of tirzepatide?",
+      "answer": "The FDA labels for tirzepatide injection list 2.5 mg once weekly for the first 4 weeks. This dose is for getting started and is not approved as a maintenance dose. Your provider confirms the right starting point for you.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-does-tirzepatide-dosing-work/"
+      ],
+      "resourceSlug": "how-does-tirzepatide-dosing-work"
+    },
+    {
+      "id": "how-does-tirzepatide-dosing-work--how-often-is-the-tirzepatide-dose-increased",
+      "origin": "learn.one80rx.com",
+      "question": "How often is the tirzepatide dose increased?",
+      "answer": "No more often than every 4 weeks. The FDA label allows 2.5 mg increases after at least 4 weeks on the current dose. Your provider may wait longer, stop at a lower maintenance dose, or step back down.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-does-tirzepatide-dosing-work/"
+      ],
+      "resourceSlug": "how-does-tirzepatide-dosing-work"
+    },
+    {
+      "id": "how-does-tirzepatide-dosing-work--what-are-the-maintenance-doses-of-tirzepatide",
+      "origin": "learn.one80rx.com",
+      "question": "What are the maintenance doses of tirzepatide?",
+      "answer": "The current FDA label for chronic weight management lists 5 mg, 10 mg, or 15 mg once weekly as maintenance options, with 15 mg as the maximum. Your provider chooses based on your response and how well you tolerate it.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-does-tirzepatide-dosing-work/"
+      ],
+      "resourceSlug": "how-does-tirzepatide-dosing-work"
+    },
+    {
+      "id": "how-does-tirzepatide-dosing-work--what-if-i-miss-a-dose-of-tirzepatide",
+      "origin": "learn.one80rx.com",
+      "question": "What if I miss a dose of tirzepatide?",
+      "answer": "Take it as soon as possible if no more than 4 days have passed. After 4 days, skip it and take your next dose on your usual day. Then continue your normal weekly schedule.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-does-tirzepatide-dosing-work/"
+      ],
+      "resourceSlug": "how-does-tirzepatide-dosing-work"
+    },
+    {
+      "id": "how-does-tirzepatide-dosing-work--can-i-change-the-day-i-take-tirzepatide",
+      "origin": "learn.one80rx.com",
+      "question": "Can I change the day I take tirzepatide?",
+      "answer": "Yes. The FDA label allows changing your weekly dose day as long as at least 3 days (72 hours) separate the two doses. Set a new weekly reminder so you stay on track.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-does-tirzepatide-dosing-work/"
+      ],
+      "resourceSlug": "how-does-tirzepatide-dosing-work"
+    },
+    {
+      "id": "how-does-tirzepatide-dosing-work--why-do-side-effects-happen-when-the-dose-goes-up",
+      "origin": "learn.one80rx.com",
+      "question": "Why do side effects happen when the dose goes up?",
+      "answer": "The FDA label reports that most nausea, vomiting, and diarrhea happened during dose escalation and decreased over time. That's why the dose rises slowly. Tell your provider about anything severe or persistent.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-does-tirzepatide-dosing-work/"
+      ],
+      "resourceSlug": "how-does-tirzepatide-dosing-work"
+    },
+    {
+      "id": "how-does-semaglutide-dosing-work--what-is-the-usual-starting-dose-of-semaglutide-injection",
+      "origin": "learn.one80rx.com",
+      "question": "What is the usual starting dose of semaglutide injection?",
+      "answer": "The FDA labels for semaglutide injection list 0.25 mg once weekly for the first 4 weeks. This starting dose helps your body adjust and is not intended as the long-term dose. Your provider confirms the right starting point for you.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-does-semaglutide-dosing-work/"
+      ],
+      "resourceSlug": "how-does-semaglutide-dosing-work"
+    },
+    {
+      "id": "how-does-semaglutide-dosing-work--how-often-is-the-semaglutide-dose-increased",
+      "origin": "learn.one80rx.com",
+      "question": "How often is the semaglutide dose increased?",
+      "answer": "Typically about every 4 weeks, following the step schedule in the FDA label. Providers may wait longer at a step if side effects are bothersome. There is no prize for reaching the top dose faster.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-does-semaglutide-dosing-work/"
+      ],
+      "resourceSlug": "how-does-semaglutide-dosing-work"
+    },
+    {
+      "id": "how-does-semaglutide-dosing-work--how-long-does-it-take-to-reach-a-maintenance-dose",
+      "origin": "learn.one80rx.com",
+      "question": "How long does it take to reach a maintenance dose?",
+      "answer": "In the current FDA injection label's schedule, the escalation steps cover weeks 1 through 16, and maintenance begins at week 17. Your timeline can be longer if your provider pauses a step. The maintenance dose itself is individualized.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-does-semaglutide-dosing-work/"
+      ],
+      "resourceSlug": "how-does-semaglutide-dosing-work"
+    },
+    {
+      "id": "how-does-semaglutide-dosing-work--what-time-of-day-should-i-take-semaglutide",
+      "origin": "learn.one80rx.com",
+      "question": "What time of day should I take semaglutide?",
+      "answer": "Any time of day works. The FDA label says to take it once weekly on the same day each week, with or without meals. Picking a consistent day and setting a reminder makes it easier to stay on schedule.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-does-semaglutide-dosing-work/"
+      ],
+      "resourceSlug": "how-does-semaglutide-dosing-work"
+    },
+    {
+      "id": "how-does-semaglutide-dosing-work--why-do-side-effects-show-up-when-the-dose-goes-up",
+      "origin": "learn.one80rx.com",
+      "question": "Why do side effects show up when the dose goes up?",
+      "answer": "Clinical trial data show digestive side effects happen most often during or shortly after a dose increase, and are usually mild to moderate and temporary. That's why providers raise the dose gradually. Report anything severe or persistent to your provider.",
+      "sourceUrls": [
+        "https://learn.one80rx.com/how-does-semaglutide-dosing-work/"
+      ],
+      "resourceSlug": "how-does-semaglutide-dosing-work"
+    }
+  ]
+}

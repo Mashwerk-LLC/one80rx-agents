@@ -1,0 +1,200 @@
+{
+  "generatedAt": "2026-11-28T02:03:22.607Z",
+  "sources": [
+    {
+      "url": "https://learn.one80rx.com",
+      "status": 200,
+      "textSha256": "b9c3b3e22baf2d5d8b07bb6653c98d72aa42584eb97928bce61963c2887cb8e2"
+    },
+    {
+      "url": "https://learn.one80rx.com/how-do-glp-1-medications-work/",
+      "status": 200,
+      "textSha256": "77a7e8e9045ba73a80f74fcdfcc1160b09af6d8da8700393e345c87ce64446cf"
+    },
+    {
+      "url": "https://learn.one80rx.com/how-do-you-inject-a-glp-1-medication/",
+      "status": 200,
+      "textSha256": "578aa2a19b759e866f94d32c9184f91aa5d1e00e0cc3ab2df24652fefed0e662"
+    },
+    {
+      "url": "https://learn.one80rx.com/how-does-semaglutide-dosing-work/",
+      "status": 200,
+      "textSha256": "e4e02c6288e2006dd62ff5a3dd419718ec22a1aece6d0064bf47fa3358fe97e4"
+    },
+    {
+      "url": "https://learn.one80rx.com/how-does-tirzepatide-dosing-work/",
+      "status": 200,
+      "textSha256": "988f9249b6194e0750194c288a4ca2fea6c191f34a2d223afb8f21d3e24fd0aa"
+    },
+    {
+      "url": "https://learn.one80rx.com/how-should-you-store-glp-1-medication/",
+      "status": 200,
+      "textSha256": "f0d0ba55a93741bd38734ef900316e301bc4ac9174358871c8117252aad623e3"
+    },
+    {
+      "url": "https://learn.one80rx.com/llms.txt",
+      "status": 200,
+      "textSha256": "488af76244939712370e9a9457fba768dce7109ec8e148a248d8942498a41ca1"
+    },
+    {
+      "url": "https://learn.one80rx.com/what-are-compounded-glp-1-medications-with-b12-or-glycine/",
+      "status": 200,
+      "textSha256": "3c50727b3d94cf898eb8d272c456d3ddabdc0934b22106830061277fa7d7c3a8"
+    },
+    {
+      "url": "https://learn.one80rx.com/what-are-the-side-effects-of-semaglutide/",
+      "status": 200,
+      "textSha256": "14f12409e77847c6bb95b18e05ae55450482322fc0ffcce90ae6d51b3bfdac65"
+    },
+    {
+      "url": "https://learn.one80rx.com/what-are-the-side-effects-of-tirzepatide/",
+      "status": 200,
+      "textSha256": "308d5fdf1b22906e6668ab6b18db67c4f3aea4bd60f293ba5609a944312167f3"
+    },
+    {
+      "url": "https://learn.one80rx.com/what-happens-if-you-miss-a-glp-1-dose/",
+      "status": 200,
+      "textSha256": "8c4c5ef7516851da6c11f486e7d0281fe25823995e85a1637cadd3a933cad878"
+    },
+    {
+      "url": "https://learn.one80rx.com/what-is-a-glp-1-plateau/",
+      "status": 200,
+      "textSha256": "6bb7de19ca08b0fa95997aca8b4199930af766511c5dfcf61a825a1432f11b5f"
+    },
+    {
+      "url": "https://learn.one80rx.com/what-is-bpc-157/",
+      "status": 200,
+      "textSha256": "dfd10584515af808114ae9408d91dc3f6c21a24a68f626ce5bb26d259b7fb71c"
+    },
+    {
+      "url": "https://learn.one80rx.com/what-is-glp-1-microdosing/",
+      "status": 200,
+      "textSha256": "8997bc9df6dedd1cbfd3d6b4e245d9aaa52fbf995ab2ce8d095b5850daaaa2cf"
+    },
+    {
+      "url": "https://learn.one80rx.com/what-is-nad/",
+      "status": 200,
+      "textSha256": "fec624a00b1115e5542425b2f8bf7341f6c45fbb4210da2aa708ff37a48e3edb"
+    },
+    {
+      "url": "https://learn.one80rx.com/what-is-semaglutide/",
+      "status": 200,
+      "textSha256": "a47d9e6825f24a7141a3f2f71a7bcbc787ea3702e6706f4491c140a40b6f53e7"
+    },
+    {
+      "url": "https://learn.one80rx.com/what-is-tirzepatide/",
+      "status": 200,
+      "textSha256": "78f5daba84c86b8605bf7d85ee9b658fc11501fcc402e2060786241ef55cadf2"
+    },
+    {
+      "url": "https://learn.one80rx.com/what-should-you-eat-on-a-glp-1-medication/",
+      "status": 200,
+      "textSha256": "4b3bacdd4b7aa4554b0546911273a5c52ff8d4a1c0a0f1fe90f78dce0724bb23"
+    },
+    {
+      "url": "https://learn.one80rx.com/who-should-not-take-a-glp-1-medication/",
+      "status": 200,
+      "textSha256": "bfdfc023a2d23a08ab7f8870fad4db8caf2449454c06ee2aaa2e43e6b43150e1"
+    },
+    {
+      "url": "https://one80rx.com/about",
+      "status": 200,
+      "textSha256": "3404707b9405df02ce001be56c0e7b5a0587ed690032285e27b95f8b767f1b26"
+    },
+    {
+      "url": "https://one80rx.com/contact",
+      "status": 200,
+      "textSha256": "2a6e81b6d527ed056329077cf123701c0e362ac7842b50025f94022fb479f9e8"
+    },
+    {
+      "url": "https://one80rx.com/eligibility",
+      "status": 200,
+      "textSha256": "352c28d8e6de2e96a8b7fa2cafc7cd6441b8424d9803a22b28c523eae6e5756b"
+    },
+    {
+      "url": "https://one80rx.com/eligibility?protocol=glp-1-microdose",
+      "status": 200,
+      "textSha256": "352c28d8e6de2e96a8b7fa2cafc7cd6441b8424d9803a22b28c523eae6e5756b"
+    },
+    {
+      "url": "https://one80rx.com/eligibility?protocol=semaglutide",
+      "status": 200,
+      "textSha256": "352c28d8e6de2e96a8b7fa2cafc7cd6441b8424d9803a22b28c523eae6e5756b"
+    },
+    {
+      "url": "https://one80rx.com/eligibility?protocol=tirzepatide",
+      "status": 200,
+      "textSha256": "352c28d8e6de2e96a8b7fa2cafc7cd6441b8424d9803a22b28c523eae6e5756b"
+    },
+    {
+      "url": "https://one80rx.com/eligibility?protocol=trt_glp1_oral",
+      "status": 200,
+      "textSha256": "352c28d8e6de2e96a8b7fa2cafc7cd6441b8424d9803a22b28c523eae6e5756b"
+    },
+    {
+      "url": "https://one80rx.com/hipaa",
+      "status": 200,
+      "textSha256": "f5491fa1e8b7f5e9dcb3bf4ac6cf021392fcfa527249ad2537a0e406224563b6"
+    },
+    {
+      "url": "https://one80rx.com/peptides",
+      "status": 200,
+      "textSha256": "14320ccbfcc0d925203690b46d1bfc3cc9e7e006a8da0544be9c12c3e5845270"
+    },
+    {
+      "url": "https://one80rx.com/peptides/eligibility",
+      "status": 200,
+      "textSha256": "4fe0bb90ac03dce54f1b74ecfd3ddc001aa4b4b7cf0b0382fc5eec5feba1b35b"
+    },
+    {
+      "url": "https://one80rx.com/peptides/eligibility?category=gh_axis",
+      "status": 200,
+      "textSha256": "0c746d02786d2252889f123b3f6d1bb1199c5873d86750965382e7c1ce4f09f8"
+    },
+    {
+      "url": "https://one80rx.com/peptides/eligibility?category=neuro",
+      "status": 200,
+      "textSha256": "0c746d02786d2252889f123b3f6d1bb1199c5873d86750965382e7c1ce4f09f8"
+    },
+    {
+      "url": "https://one80rx.com/peptides/eligibility?category=sexual_health",
+      "status": 200,
+      "textSha256": "0c746d02786d2252889f123b3f6d1bb1199c5873d86750965382e7c1ce4f09f8"
+    },
+    {
+      "url": "https://one80rx.com/peptides/nad",
+      "status": 200,
+      "textSha256": "815a05b03b8f904354ce0b91a5c92ea18e0b16b66ff531319f193c747e49f822"
+    },
+    {
+      "url": "https://one80rx.com/peptides/pt-141",
+      "status": 200,
+      "textSha256": "0283b8e8d137ab942d557d73251ea14922ceff8f774713f72158450503fc6bc9"
+    },
+    {
+      "url": "https://one80rx.com/peptides/sermorelin",
+      "status": 200,
+      "textSha256": "822cf39c77607271a5b1aae61320d98aa9e44847eac4c22a71504beac795678f"
+    },
+    {
+      "url": "https://one80rx.com/terms",
+      "status": 200,
+      "textSha256": "b3b0299b94d975fd7d5ec3f22a238008f4443eaa9d690f12534e790901e7f086"
+    },
+    {
+      "url": "https://one80rx.com/treatments/glp-1-microdose",
+      "status": 200,
+      "textSha256": "36ad1dd71dc7a1e3758ede7c9b7965e45baed517b5a77aea7e886b15ddc8e1a4"
+    },
+    {
+      "url": "https://one80rx.com/treatments/semaglutide",
+      "status": 200,
+      "textSha256": "967cfba989e9a812fb81be4bf5afe6443befa2ec760c60c397647332e4c46c4a"
+    },
+    {
+      "url": "https://one80rx.com/treatments/tirzepatide",
+      "status": 200,
+      "textSha256": "257bd8726d222136d1009ad1e646cb0f6c9351562da340ea6253ed4072f5d9e4"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "reviewedOn": "2026-11-28",
+  "eligibilityUrl": "https://one80rx.com/eligibility",
+  "note": "A protocol query is added only for these values. Each returned HTTP 200 on 2026-11-28 and is a published link or a product key on the live site. An unrecognized protocol string also returns HTTP 200 because the intake page is a web app, so status code alone is not treated as verification.",
+  "protocols": [
+    {
+      "protocol": "semaglutide",
+      "label": "Semaglutide",
+      "treatmentSlug": "semaglutide",
+      "verification": "Linked from the public homepage as /eligibility?protocol=semaglutide. Present in the site client allowlist. HTTP 200 on 2026-11-28."
+    },
+    {
+      "protocol": "tirzepatide",
+      "label": "Tirzepatide",
+      "treatmentSlug": "tirzepatide",
+      "verification": "Linked from the public homepage as /eligibility?protocol=tirzepatide. Present in the site client allowlist. HTTP 200 on 2026-11-28."
+    },
+    {
+      "protocol": "glp-1-microdose",
+      "label": "GLP-1 Microdose",
+      "treatmentSlug": "glp-1-microdose",
+      "verification": "Linked from the public homepage as /eligibility?protocol=glp-1-microdose. Present in the site client allowlist. HTTP 200 on 2026-11-28."
+    },
+    {
+      "protocol": "trt_glp1_oral",
+      "label": "GLP-1 Oral",
+      "treatmentSlug": "glp-1-oral",
+      "verification": "Linked from the public peptides page as /eligibility?protocol=trt_glp1_oral. The intake payload includes a product with this key named GLP-1 Oral. HTTP 200 on 2026-11-28. This value is not in the three-item analytics allowlist."
+    }
+  ]
+}

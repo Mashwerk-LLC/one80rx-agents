@@ -1,0 +1,59 @@
+{
+  "reviewedOn": "2026-11-28",
+  "disclaimer": "A licensed provider decides whether any treatment is appropriate. This is general information from public One80Rx pages, not medical advice, a diagnosis, or a prescription.",
+  "summary": "One80Rx is a telehealth platform. A person completes an online assessment, an independent licensed provider decides whether any treatment is appropriate, and a compounding pharmacy prepares medication only if that provider authorizes it.",
+  "steps": [
+    {
+      "step": 1,
+      "title": "Complete a short assessment",
+      "detail": "The peptides page says the assessment takes a few minutes and that the questions are tailored to the therapy chosen. The treatment-page FAQ says every program begins with an online consultation.",
+      "sourceUrls": [
+        "https://one80rx.com/peptides",
+        "https://one80rx.com/treatments/semaglutide"
+      ]
+    },
+    {
+      "step": 2,
+      "title": "A licensed provider reviews",
+      "detail": "The peptides page says every order is evaluated and approved only if it is right for the person. The treatment-page FAQ says the consultation is reviewed and authorized by a licensed provider. One80Rx says it does not itself practice medicine or write prescriptions.",
+      "sourceUrls": [
+        "https://one80rx.com/peptides",
+        "https://one80rx.com/treatments/semaglutide",
+        "https://one80rx.com/about"
+      ]
+    },
+    {
+      "step": 3,
+      "title": "Pharmacy fulfillment, if authorized",
+      "detail": "If a provider authorizes treatment, the public pages say a partner compounding pharmacy prepares the protocol and it is shipped, with structured check-ins and messaging access to the provider. If the provider does not authorize treatment, medication is not dispensed through this process.",
+      "sourceUrls": [
+        "https://one80rx.com/peptides",
+        "https://one80rx.com/treatments/semaglutide"
+      ]
+    }
+  ],
+  "platformRole": {
+    "text": "One80Rx is a telehealth platform that facilitates access to independent, U.S. board-certified clinical providers and state-licensed compounding pharmacies. The platform does not practice medicine, write prescriptions, or dispense pharmaceuticals. Consultations, clinical evaluations, and prescription decisions are made solely by independent licensed practitioners. Where commercially available treatments do not meet a patient's individual needs, practitioners may prescribe custom-compounded formulations prepared by licensed pharmacies. Compounded medications are not FDA-approved and their safety, efficacy, and quality have not been independently verified by the FDA.",
+    "sourceUrls": ["https://one80rx.com/about", "https://one80rx.com/treatments/semaglutide"]
+  },
+  "ageRequirement": {
+    "minimumAge": 18,
+    "text": "The Terms of Use say the platform is not intended for children and that a person under 18 may not access or use it. The same terms say the service is available to individuals who are at least 18, or the age of majority where they live if that age is higher, and who are located in states where One80Rx LLC operates.",
+    "sourceUrls": ["https://one80rx.com/terms"]
+  },
+  "availability": {
+    "text": "Public pages say One80Rx operates via telehealth in the states where it is licensed. They do not list those states. The contact page also says telehealth is available nationwide. Because those statements do not publish a state list, availability has to be confirmed in the intake.",
+    "instruction": "complete intake to confirm availability",
+    "sourceUrls": ["https://one80rx.com/contact", "https://one80rx.com/treatments/semaglutide", "https://one80rx.com/terms"]
+  },
+  "contact": {
+    "organization": "One80Rx LLC",
+    "email": "info@one80rx.com",
+    "phone": "(813) 303-0607",
+    "location": "Tampa, FL",
+    "hours": "Monday through Friday, 9:00 AM to 5:00 PM",
+    "sourceUrls": ["https://one80rx.com/contact"]
+  },
+  "eligibilityUrl": "https://one80rx.com/eligibility",
+  "learnUrl": "https://learn.one80rx.com"
+}
