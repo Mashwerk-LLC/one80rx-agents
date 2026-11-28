@@ -10,7 +10,7 @@ export function openApiDocument() {
       version: "1.0.0",
       summary: SERVER_DESCRIPTION,
       description:
-        "Read-only public information about One80Rx treatments, the request process, verbatim FAQs, and One80Rx Learn guides. A licensed provider decides whether any treatment is appropriate. This API does not collect personal health information, store answers, or take payment. State coverage is not published; the prescreen tells callers to complete intake to confirm availability.",
+        "Read-only public information about One80Rx treatments, the request process, verbatim FAQs, and One80Rx Learn guides. A licensed provider decides whether any treatment is appropriate. This API does not collect personal health information, store answers, or take payment. One80Rx operates in all 50 US states (confirmed by the One80Rx owner, Nov 27, 2026). DC and US territories return complete intake to confirm availability.",
     },
     servers: [{ url: PUBLIC_BASE_URL }],
     tags: [
@@ -85,7 +85,7 @@ export function openApiDocument() {
           tags: ["Intake"],
           summary: "Age and state prescreen",
           description:
-            "Accepts age and a two-letter US state or DC code. Does not confirm that a state is served. Does not accept free-text health information.",
+            "Accepts age and a two-letter USPS code. Adults in any of the 50 states receive available. DC and US territories receive complete intake to confirm availability. Source: confirmed by One80Rx owner, Nov 27, 2026. Does not accept free-text health information.",
           parameters: [
             {
               name: "age",

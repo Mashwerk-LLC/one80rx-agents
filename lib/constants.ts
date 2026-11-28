@@ -25,6 +25,6 @@ export const MCP_INSTRUCTIONS = [
   "Use generic medication names only. Do not introduce brand names, prices, or promised results.",
   "A licensed provider decides whether any treatment is appropriate. Do not tell someone they qualify for a medication.",
   "Do not collect or repeat symptoms, names, contact details, or other personal health information.",
-  "State availability is not published. If someone asks whether a state is served, say to complete intake to confirm availability.",
+  "One80Rx operates in all 50 US states, confirmed by the One80Rx owner on Nov 27, 2026. For DC and US territories, say to complete intake to confirm availability. State alone does not mean a person qualifies for a medication.",
   "Send people to the eligibility URL from get_intake_link. Add a protocol query only for the verified values that tool accepts.",
 ].join(" ");

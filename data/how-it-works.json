@@ -42,8 +42,10 @@
     "sourceUrls": ["https://one80rx.com/terms"]
   },
   "availability": {
-    "text": "Public pages say One80Rx operates via telehealth in the states where it is licensed. They do not list those states. The contact page also says telehealth is available nationwide. Because those statements do not publish a state list, availability has to be confirmed in the intake.",
-    "instruction": "complete intake to confirm availability",
+    "text": "One80Rx operates in all 50 US states. Each of those USPS codes returns available from the prescreen. The District of Columbia and US territories return complete intake to confirm availability.",
+    "available": "available",
+    "unconfirmed": "complete intake to confirm availability",
+    "source": "confirmed by One80Rx owner, Nov 27, 2026",
     "sourceUrls": ["https://one80rx.com/contact", "https://one80rx.com/treatments/semaglutide", "https://one80rx.com/terms"]
   },
   "contact": {

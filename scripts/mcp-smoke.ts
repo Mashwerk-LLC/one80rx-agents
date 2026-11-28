@@ -61,8 +61,21 @@ async function main() {
       arguments: { age: 40, state: "NY" },
     })),
   );
-  if (!adult.data.message.toLowerCase().includes("complete intake to confirm availability")) {
-    throw new Error("Adult prescreen did not use the availability instruction");
+  if (adult.data.availability !== "available") {
+    throw new Error(`Expected NY to be available, got ${adult.data.availability}`);
+  }
+  if (adult.data.source !== "confirmed by One80Rx owner, Nov 27, 2026") {
+    throw new Error("Missing owner confirmation source");
+  }
+
+  const district = JSON.parse(
+    textOf(await client.callTool({
+      name: "eligibility_prescreen",
+      arguments: { age: 40, state: "DC" },
+    })),
+  );
+  if (district.data.availability !== "complete intake to confirm availability") {
+    throw new Error(`Expected DC to stay unconfirmed, got ${district.data.availability}`);
   }
 
   const rejected = await client.callTool({

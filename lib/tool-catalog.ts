@@ -22,7 +22,7 @@ export const TOOLS = [
     name: "how_it_works",
     title: "How One80Rx works",
     description:
-      "Describe the public One80Rx process: an online assessment, a decision by an independent licensed provider, and pharmacy fulfillment only if that provider authorizes treatment. Includes the published age minimum and the fact that state availability is not listed. Read-only.",
+      "Describe the public One80Rx process: an online assessment, a decision by an independent licensed provider, and pharmacy fulfillment only if that provider authorizes treatment. Includes the age minimum and that One80Rx operates in all 50 US states. Read-only.",
   },
   {
     name: "get_faqs",
@@ -40,7 +40,7 @@ export const TOOLS = [
     name: "eligibility_prescreen",
     title: "Eligibility prescreen",
     description:
-      "Non-clinical check of two fields only: age as a whole number, and a two-letter US state or DC code. Under 18, the public terms say the platform cannot be used. At 18 or older, the result does not confirm that a state is served; it says to complete intake to confirm availability. Rejects symptoms, names, and any other field. Stores nothing.",
+      "Non-clinical check of two fields only: age as a whole number, and a two-letter USPS code. Under 18, the public terms say the platform cannot be used. At 18 or older, each of the 50 states returns available. DC and US territories return complete intake to confirm availability. Source: confirmed by One80Rx owner, Nov 27, 2026. Rejects symptoms, names, and any other field. Stores nothing.",
   },
   {
     name: "get_intake_link",

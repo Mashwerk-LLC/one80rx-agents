@@ -4,8 +4,9 @@ import { GET as intakeGet } from "../app/api/v1/intake-link/route";
 import { GET as prescreenGet } from "../app/api/v1/prescreen/route";
 import { AVAILABILITY_INSTRUCTION } from "../lib/constants";
 import { resetRateLimitForTests } from "../lib/http";
-import { getTreatment, intakeLink, listTreatments, prescreen } from "../lib/service";
+import { getHowItWorks, getTreatment, intakeLink, listTreatments, prescreen } from "../lib/service";
 import { PublicError } from "../lib/errors";
+import { UNCONFIRMED_JURISDICTIONS, US_STATES } from "../lib/states";
 
 describe("treatments", () => {
   it("lists every public treatment and loads one", () => {
@@ -28,17 +29,33 @@ describe("treatments", () => {
 });
 
 describe("prescreen", () => {
-  it("sends adults to intake without claiming a state is served", () => {
-    const result = prescreen(42, "fl");
-    assert.equal(result.data.ageEligible, true);
-    assert.equal(result.data.state, "FL");
-    assert.match(result.data.message, new RegExp(AVAILABILITY_INSTRUCTION));
-    assert.equal(result.data.intakeUrl, "https://one80rx.com/eligibility");
+  it("returns available for every US state", () => {
+    assert.equal(US_STATES.length, 50);
+    const codes = US_STATES.map((item) => item.code);
+    assert.equal(new Set(codes).size, 50);
+    assert.equal(codes.includes("DC"), false);
+    for (const item of US_STATES) {
+      const result = prescreen(30, item.code.toLowerCase());
+      assert.equal(result.data.availability, "available", item.code);
+      assert.equal(result.data.state, item.code);
+      assert.equal(result.data.source, "confirmed by One80Rx owner, Nov 27, 2026");
+    }
+    const listed = getHowItWorks().data.availability.states;
+    assert.deepEqual(listed.map((item: { code: string }) => item.code), codes);
+  });
+
+  it("asks for intake in DC and the territories", () => {
+    for (const item of UNCONFIRMED_JURISDICTIONS) {
+      const result = prescreen(40, item.code);
+      assert.equal(result.data.availability, AVAILABILITY_INSTRUCTION, item.code);
+      assert.equal(result.data.source, "confirmed by One80Rx owner, Nov 27, 2026");
+    }
   });
 
   it("stops under 18", () => {
     const result = prescreen(17, "CA");
     assert.equal(result.data.ageEligible, false);
+    assert.equal(result.data.availability, "not_eligible_age");
     assert.equal(result.data.intakeUrl, null);
   });
 

@@ -13,7 +13,7 @@ export function GET(request: Request) {
         throw new PublicError(
           400,
           "invalid_input",
-          "age and state are required. Send age as a whole number and state as a two-letter code.",
+          "age and state are required. Send age as a whole number and state as a two-letter USPS code.",
         );
       }
       if (!/^\d{1,3}$/.test(ageRaw)) {

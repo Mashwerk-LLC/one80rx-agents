@@ -45,7 +45,7 @@ export default function Home() {
             <h2 className="font-serif text-2xl">What this host will not do</h2>
             <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-6 text-muted">
               <li>It does not say whether a person qualifies for a medication.</li>
-              <li>It does not list which states are served. That is confirmed in the intake.</li>
+              <li>It lists the 50 states where One80Rx operates. DC and US territories are confirmed in the intake.</li>
               <li>It does not quote prices or brand names.</li>
               <li>It is not the patient portal at one80rx.com.</li>
             </ul>

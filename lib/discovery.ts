@@ -95,7 +95,7 @@ This host is not the patient portal and it is not one80rx.com. It does not colle
 - [How it works](${PUBLIC_BASE_URL}/api/v1/how-it-works)
 - [FAQs](${PUBLIC_BASE_URL}/api/v1/faqs)
 - [Educational resources](${PUBLIC_BASE_URL}/api/v1/resources)
-- [Prescreen](${PUBLIC_BASE_URL}/api/v1/prescreen?age=18&state=DC) — age and US state code only
+- [Prescreen](${PUBLIC_BASE_URL}/api/v1/prescreen?age=18&state=FL) — age and a USPS code. All 50 states return available. DC and US territories return complete intake to confirm availability. Source: confirmed by One80Rx owner, Nov 27, 2026.
 - [Intake link](${PUBLIC_BASE_URL}/api/v1/intake-link)
 
 ## MCP

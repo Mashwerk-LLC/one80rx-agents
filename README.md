@@ -41,7 +41,7 @@ Base path: `/api/v1`
 
 The OpenAPI 3.1 document is at `/openapi.json`. Its server URL is `https://agents.one80rx.com`.
 
-Prescreen accepts `age` (whole number) and `state` (two-letter US state or DC). It does not accept symptoms or other free text. Under 18, the public terms say the platform is not available. At 18 or older, the response says to complete intake to confirm availability, because the public pages do not list licensed states.
+Prescreen accepts `age` (whole number) and `state` (a two-letter USPS code). It does not accept symptoms or other free text. Under 18, the public terms say the platform is not available. At 18 or older, each of the 50 states returns `available`. DC and the US territories (AS, GU, MP, PR, VI) return `complete intake to confirm availability`. The state list is in `data/states.json`. Source: confirmed by One80Rx owner, Nov 27, 2026.
 
 `protocol` is added only for `semaglutide`, `tirzepatide`, `glp-1-microdose`, and `trt_glp1_oral`. Anything else is rejected and is not appended to the URL.
 
@@ -183,7 +183,7 @@ Checked on 28 November 2026 by fetching the live pages:
 - Learn guide URLs from `https://learn.one80rx.com/llms.txt` returned HTTP 200. FAQ answers with FAQPage JSON-LD were copied verbatim.
 - `https://one80rx.com/llms.txt` returned 404. There is no llms file on the main site.
 - The eligibility URL returned HTTP 200 for `semaglutide`, `tirzepatide`, `glp-1-microdose`, and `trt_glp1_oral`. The first three are homepage links and are in the site's client allowlist. `trt_glp1_oral` is the peptides-page link and a product key in the intake payload. An unknown protocol string also returned HTTP 200, because the intake page is a web app, so status code alone was not treated as proof. The intake UI was not clicked through in a browser, so preselection of a protocol inside the form was not confirmed.
-- No public page listed the states where One80Rx is licensed. The contact page says both that telehealth is available nationwide and that One80Rx operates where it is licensed. The prescreen does not invent a coverage list.
+- The One80Rx owner confirmed on Nov 27, 2026 that One80Rx operates in all 50 US states. That confirmation is the source for the prescreen. DC and US territories still return complete intake to confirm availability. The public pages themselves still do not print the 50-state list.
 - The GLP-1 Microdose and GLP-1 Oral pages do not name a single active ingredient. This API does not guess one.
 - No public BPC-157 treatment page was found. The Learn guide is included as education only.
 - The treatment-page FAQ says One80Rx is HIPAA compliant. The HIPAA notice says One80Rx LLC is not technically a covered entity and has elected to substantially comply. Both are included, with sources.

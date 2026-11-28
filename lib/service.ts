@@ -16,7 +16,12 @@ import {
   verifiedProtocols,
 } from "@/lib/data";
 import { PublicError } from "@/lib/errors";
-import { normalizeStateCode } from "@/lib/states";
+import {
+  classifyJurisdiction,
+  STATE_COVERAGE_SOURCE,
+  UNCONFIRMED_JURISDICTIONS,
+  US_STATES,
+} from "@/lib/states";
 
 export type Envelope<T> = {
   disclaimer: string;
@@ -62,7 +67,14 @@ export function getTreatment(slug: string) {
 }
 
 export function getHowItWorks() {
-  return envelope(howItWorks.reviewedOn, howItWorks);
+  return envelope(howItWorks.reviewedOn, {
+    ...howItWorks,
+    availability: {
+      ...howItWorks.availability,
+      states: US_STATES,
+      unconfirmedJurisdictions: UNCONFIRMED_JURISDICTIONS,
+    },
+  });
 }
 
 export function listFaqs() {
@@ -85,24 +97,19 @@ export function prescreen(age: number, state: string) {
       "Age must be a whole number from 0 through 120.",
     );
   }
-  const stateCode = normalizeStateCode(state);
-  if (!stateCode || state.trim().length !== 2) {
+  const jurisdiction = classifyJurisdiction(state);
+  if (!jurisdiction) {
     throw new PublicError(
       400,
       "invalid_input",
-      "State must be a two-letter US state or DC code. This check does not confirm availability.",
+      "State must be a two-letter USPS code for a US state, DC, or a US territory.",
     );
   }
-
-  const sources = [
-    "https://one80rx.com/terms",
-    "https://one80rx.com/contact",
-  ];
 
   if (age < 18) {
     return envelope(howItWorks.reviewedOn, {
       ageEligible: false,
-      state: stateCode,
+      state: jurisdiction.code,
       availability: "not_eligible_age" as const,
       message:
         "The public Terms of Use say the platform is not for anyone under 18. This check is not a clinical decision.",
@@ -111,13 +118,25 @@ export function prescreen(age: number, state: string) {
     });
   }
 
+  if (jurisdiction.availability === "available") {
+    return envelope(howItWorks.reviewedOn, {
+      ageEligible: true,
+      state: jurisdiction.code,
+      availability: "available" as const,
+      message:
+        "One80Rx operates in this state. A licensed provider still decides whether any treatment is appropriate.",
+      intakeUrl: ELIGIBILITY_URL,
+      source: STATE_COVERAGE_SOURCE,
+    });
+  }
+
   return envelope(howItWorks.reviewedOn, {
     ageEligible: true,
-    state: stateCode,
-    availability: "unconfirmed" as const,
-    message: `One80Rx says it operates in the states where it is licensed, and the public pages do not list those states. ${AVAILABILITY_INSTRUCTION}.`,
+    state: jurisdiction.code,
+    availability: AVAILABILITY_INSTRUCTION,
+    message: AVAILABILITY_INSTRUCTION,
     intakeUrl: ELIGIBILITY_URL,
-    sourceUrls: sources,
+    source: STATE_COVERAGE_SOURCE,
   });
 }
 
