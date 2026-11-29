@@ -1,8 +1,15 @@
 export const SERVER_NAME = "com.one80rx/treatments";
-export const SERVER_VERSION = "1.0.0";
+export const SERVER_VERSION = "1.0.2";
 export const SERVER_TITLE = "One80Rx Treatments";
 export const SERVER_DESCRIPTION =
   "Read-only One80Rx treatment facts for AI agents. Not medical advice.";
+
+/** PNG served by the main site. Dimensions checked against the file: 220×212. */
+export const SERVER_ICON = {
+  src: "https://one80rx.com/icon.png",
+  mimeType: "image/png",
+  sizes: ["220x212"],
+} as const;
 
 export const PUBLIC_BASE_URL = (
   process.env.PUBLIC_BASE_URL ?? "https://agents.one80rx.com"

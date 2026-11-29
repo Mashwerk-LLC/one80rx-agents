@@ -3,12 +3,23 @@
   "name": "com.one80rx/treatments",
   "title": "One80Rx Treatments",
   "description": "Read-only One80Rx treatment facts for AI agents. Not medical advice.",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "websiteUrl": "https://agents.one80rx.com",
+  "repository": {
+    "url": "https://github.com/Mashwerk-LLC/one80rx-agents",
+    "source": "github"
+  },
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://agents.one80rx.com/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://one80rx.com/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["220x212"]
     }
   ]
 }
