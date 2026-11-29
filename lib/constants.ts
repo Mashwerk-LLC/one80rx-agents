@@ -1,5 +1,5 @@
 export const SERVER_NAME = "com.one80rx/treatments";
-export const SERVER_VERSION = "1.0.1";
+export const SERVER_VERSION = "1.0.2";
 export const SERVER_TITLE = "One80Rx Treatments";
 export const SERVER_DESCRIPTION =
   "Read-only One80Rx treatment facts for AI agents. Not medical advice.";

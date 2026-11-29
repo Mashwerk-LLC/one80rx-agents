@@ -65,6 +65,10 @@ export function registryServerJson() {
     description: SERVER_DESCRIPTION,
     version: SERVER_VERSION,
     websiteUrl: PUBLIC_BASE_URL,
+    repository: {
+      url: "https://github.com/Mashwerk-LLC/one80rx-agents",
+      source: "github",
+    },
     remotes: [
       {
         type: "streamable-http",

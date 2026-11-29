@@ -14,6 +14,11 @@ describe("discovery documents", () => {
     );
     assert.deepEqual(committed, registryServerJson());
     assert.equal(committed.description, SERVER_DESCRIPTION);
+    assert.equal(committed.version, "1.0.2");
+    assert.deepEqual(committed.repository, {
+      url: "https://github.com/Mashwerk-LLC/one80rx-agents",
+      source: "github",
+    });
     assert.deepEqual(committed.icons, [SERVER_ICON]);
     assert.equal(committed.remotes[0].type, "streamable-http");
     assert.equal(committed.remotes[0].url, "https://agents.one80rx.com/mcp");
