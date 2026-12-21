@@ -3,7 +3,20 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, it } from "node:test";
 import { SERVER_DESCRIPTION, SERVER_ICON } from "../lib/constants";
-import { aiCatalog, llmsText, registryServerJson, robotsText, serverCard } from "../lib/discovery";
+import {
+  agentCard,
+  aiCatalog,
+  llmsFullText,
+  llmsText,
+  publicSitemapUrls,
+  registryServerJson,
+  robotsText,
+  serverCard,
+  sitemapXml,
+  wellKnownMcpServerCard,
+} from "../lib/discovery";
+import { treatments } from "../lib/data";
+import { TOOLS } from "../lib/tool-catalog";
 import { openApiDocument } from "../lib/openapi";
 import { consumeRateLimit, resetRateLimitForTests } from "../lib/http";
 
@@ -39,8 +52,71 @@ describe("discovery documents", () => {
   it("allows AI crawlers and points llms.txt at the API", () => {
     assert.match(robotsText(), /User-agent: GPTBot\nAllow: \//);
     assert.match(robotsText(), /User-agent: ClaudeBot\nAllow: \//);
+    assert.match(robotsText(), /Sitemap: https:\/\/agents\.one80rx\.com\/sitemap\.xml/);
     assert.match(llmsText(), /\/api\/v1\/treatments/);
     assert.match(llmsText(), /https:\/\/one80rx.com\/eligibility/);
+    assert.match(llmsText(), /\/llms-full\.txt/);
+  });
+
+  it("publishes an A2A agent card for the read-only discovery API", () => {
+    const card = agentCard();
+    assert.equal(card.name, "One80Rx Treatments");
+    assert.equal(card.version, "1.0.2");
+    assert.equal(card.documentationUrl, "https://agents.one80rx.com/llms.txt");
+    assert.equal(card.supportedInterfaces[0]?.url, "https://agents.one80rx.com/api/v1");
+    assert.equal(card.supportedInterfaces[1]?.url, "https://agents.one80rx.com/mcp");
+    assert.equal(card.skills.length, TOOLS.length + 1);
+    for (const tool of TOOLS) {
+      assert.ok(card.skills.some((skill) => skill.id === tool.name), tool.name);
+    }
+    assert.ok(card.skills.some((skill) => skill.id === "eligibility-handoff"));
+    assert.match(JSON.stringify(card), /https:\/\/one80rx\.com\/eligibility/);
+    assert.equal(card.capabilities.streaming, false);
+  });
+
+  it("publishes a well-known MCP server card for the seven read-only tools", () => {
+    const card = wellKnownMcpServerCard();
+    assert.equal(card.name, "com.one80rx/treatments");
+    assert.equal(card.remotes[0]?.url, "https://agents.one80rx.com/mcp");
+    assert.equal(card.authentication.required, false);
+    assert.equal(card.tools.length, 7);
+    assert.deepEqual(
+      card.tools.map((tool) => tool.name),
+      TOOLS.map((tool) => tool.name),
+    );
+    for (const tool of card.tools) {
+      assert.equal(tool.annotations.readOnlyHint, true);
+      assert.equal(tool.annotations.destructiveHint, false);
+    }
+  });
+
+  it("lists public canonical URLs in the sitemap", () => {
+    const xml = sitemapXml();
+    assert.match(xml, /^<\?xml version="1.0" encoding="UTF-8"\?>/);
+    assert.match(xml, /<urlset xmlns="http:\/\/www.sitemaps.org\/schemas\/sitemap\/0.9">/);
+    for (const loc of publicSitemapUrls()) {
+      assert.match(xml, new RegExp(`<loc>${loc.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}</loc>`));
+    }
+    for (const treatment of treatments) {
+      assert.match(xml, new RegExp(`/api/v1/treatments/${treatment.slug}<`));
+    }
+    assert.equal(xml.includes("/api/v1/prescreen"), false);
+    assert.equal(xml.includes("/mcp</loc>"), false);
+  });
+
+  it("expands llms.txt from repository treatment and tool data", () => {
+    const text = llmsFullText();
+    assert.match(text, /# One80Rx Agents/);
+    assert.match(text, /https:\/\/one80rx\.com\/eligibility/);
+    assert.match(text, /com\.one80rx\/treatments/);
+    for (const treatment of treatments) {
+      assert.match(text, new RegExp(treatment.slug));
+      assert.match(text, new RegExp(treatment.name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
+    }
+    for (const tool of TOOLS) {
+      assert.match(text, new RegExp(tool.name));
+      assert.match(text, new RegExp(tool.description.slice(0, 40).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
+    }
   });
 
   it("documents the read endpoints in OpenAPI", () => {

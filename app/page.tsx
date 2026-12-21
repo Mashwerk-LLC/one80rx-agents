@@ -7,7 +7,9 @@ const links = [
   { href: MAIN_SITE_URL, label: "One80Rx", detail: "Main site, run separately" },
   { href: "/openapi.json", label: "OpenAPI", detail: "REST contract" },
   { href: "/llms.txt", label: "llms.txt", detail: "Agent discovery file" },
+  { href: "/llms-full.txt", label: "llms-full.txt", detail: "Expanded agent index" },
   { href: "/mcp/server-card", label: "MCP server card", detail: "Streamable HTTP at /mcp" },
+  { href: "/.well-known/agent-card.json", label: "Agent card", detail: "A2A discovery document" },
 ];
 
 export default function Home() {

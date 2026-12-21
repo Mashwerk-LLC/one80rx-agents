@@ -96,8 +96,12 @@ After deploy, give the host `https://agents.one80rx.com/mcp`. No token is requir
 | URL | What it is |
 | --- | --- |
 | `/llms.txt` | Agent-oriented index for this host |
-| `/robots.txt` | Allows general and AI crawlers |
+| `/llms-full.txt` | Expanded index generated from the treatment, FAQ, resource, and tool data |
+| `/robots.txt` | Allows general and AI crawlers and points at the sitemap |
+| `/sitemap.xml` | Public canonical URLs on this host |
 | `/.well-known/ai-catalog.json` | AI Catalog pointing at the server card |
+| `/.well-known/agent-card.json` | A2A Agent Card for the read-only treatment discovery API and MCP server |
+| `/.well-known/mcp/server-card.json` | MCP Server Card at the well-known discovery path |
 | `/mcp/server-card` | MCP server card |
 
 The card location follows the server-card discovery note: append `/server-card` to the Streamable HTTP URL. The catalog identifier is `urn:air:one80rx.com:mcp:treatments`. A `.well-known` file is used for the catalog, not for the card. OAuth metadata is not published because this server does not require a token.
