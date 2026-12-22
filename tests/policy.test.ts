@@ -3,7 +3,7 @@ import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { describe, it } from "node:test";
 import { DISCLAIMER, SERVER_DESCRIPTION } from "../lib/constants";
-import { llmsText } from "../lib/discovery";
+import { agentCard, llmsFullText, llmsText, wellKnownMcpServerCard } from "../lib/discovery";
 import { resources, treatments } from "../lib/data";
 import { TOOLS } from "../lib/tool-catalog";
 
@@ -37,6 +37,12 @@ describe("public copy", () => {
       ["app/page.tsx", readFileSync(join(root, "app/page.tsx"), "utf8")] as const,
       ["mcp argument descriptions", argumentDescriptions] as const,
       ["llms.txt", llmsText()] as const,
+      ["llms-full.txt", llmsFullText()] as const,
+      ["agent-card.json", JSON.stringify(agentCard())] as const,
+      [
+        "well-known mcp server card",
+        JSON.stringify(wellKnownMcpServerCard()).replaceAll("$schema", "schema"),
+      ] as const,
       ["tools", TOOLS.map((tool) => `${tool.title}\n${tool.description}`).join("\n")] as const,
       ["disclaimer", DISCLAIMER] as const,
     ];

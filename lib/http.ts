@@ -140,3 +140,73 @@ export async function handleGet(
 export function optionsResponse(methods: string): Response {
   return new Response(null, { status: 204, headers: corsHeaders(methods) });
 }
+
+export function serveCachedDocument(
+  request: Request,
+  options: {
+    path: string;
+    body: string;
+    contentType: string;
+    cacheControl?: string;
+    etag?: string;
+  },
+): Response {
+  const started = Date.now();
+  const cacheControl = options.cacheControl ?? "public, max-age=3600";
+  const limit = consumeRateLimit(clientKey(request));
+  if (limit.limited) {
+    logRequest({
+      method: "GET",
+      path: options.path,
+      status: 429,
+      ms: Date.now() - started,
+    });
+    return withCors(
+      new Response(
+        options.contentType.includes("json")
+          ? JSON.stringify({
+              error: { code: "rate_limited", message: "Too many requests." },
+            })
+          : "Too many requests.\n",
+        {
+          status: 429,
+          headers: {
+            "content-type": options.contentType.includes("json")
+              ? "application/json; charset=utf-8"
+              : "text/plain; charset=utf-8",
+            "retry-after": String(limit.retryAfter),
+            "cache-control": "private, no-store",
+          },
+        },
+      ),
+      "GET, OPTIONS",
+    );
+  }
+  if (options.etag && request.headers.get("if-none-match") === options.etag) {
+    logRequest({
+      method: "GET",
+      path: options.path,
+      status: 304,
+      ms: Date.now() - started,
+    });
+    return withCors(
+      new Response(null, {
+        status: 304,
+        headers: { etag: options.etag, "cache-control": cacheControl },
+      }),
+      "GET, OPTIONS",
+    );
+  }
+  logRequest({
+    method: "GET",
+    path: options.path,
+    status: 200,
+    ms: Date.now() - started,
+  });
+  const headers = new Headers({
+    "content-type": options.contentType,
+    "cache-control": cacheControl,
+  });
+  if (options.etag) headers.set("etag", options.etag);
+  return withCors(new Response(options.body, { status: 200, headers }), "GET, OPTIONS");
+}
